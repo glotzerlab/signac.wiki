@@ -10,17 +10,17 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 
 ### Checklist
 
-* [ ] Create release branch (see instructions below)
-* [ ] Finalize changelog (review commits to ensure completeness)
-* [ ] Review and update `CITATION.cff` and `contributors.yaml`; update zenodo metadata with `./sync-zenodo-metadata.py`
-* [ ] Draft release on GitHub (put changelog in description, see past releases for format)
-* [ ] Merge master into release branch
-* [ ] Bump version with `bumpversion [patch|minor|major] command.
-* [ ] Push release branch
+* [ ] Create release branch (see instructions below).
+* [ ] Finalize changelog (review commits to ensure completeness).
+* [ ] Review and update `CITATION.cff` and `contributors.yaml`; update zenodo metadata with `./sync-zenodo-metadata.py`.
+* [ ] Draft release on GitHub (put changelog in description, see past releases for format).
+* [ ] Merge master into release branch.
+* [ ] Bump version with `bumpversion [patch|minor|major]` command.
+* [ ] Push release branch.
 * [ ] Check PyPI staging test package build and review README.
 * [ ] Apply any last minute changes if needed.
-* [ ] Publish release on GitHub
-* [ ] Merge release branch into master (see instructions)
+* [ ] Publish release on GitHub.
+* [ ] Merge release branch into master (see instructions).
 * [ ] Update conda-forge feedstock.
 * [ ] Check that the conda-packages have been updated.
 * [ ] Review and create Zenodo release (see instructions).
@@ -45,9 +45,9 @@ git push
 git branch -d release/X.X.X
 ```
 
-### Upload to zenodo (optional)
+### Upload to Zenodo
 
-Please use the [upload-zenodo](https://github.com/csadorf/zenodo-upload) script:
+In case that the automatic upload failed, please use the [upload-zenodo](https://github.com/csadorf/zenodo-upload) script:
 
 ```
 upload-zenodo glotzerlab signac vX.X.X --new-version --deposit-id 2594024
