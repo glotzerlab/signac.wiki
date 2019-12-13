@@ -10,7 +10,7 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 
 ### Checklist
 
-* [ ] Create release (see instructions below)
+* [ ] Create release branch (see instructions below)
 * [ ] Finalize changelog (review commits to ensure completeness)
 * [ ] Review and update `CITATION.cff` and `contributors.yaml`; update zenodo metadata with `./sync-zenodo-metadata.py`
 * [ ] Draft release on GitHub (put changelog in description, see past releases for format)
