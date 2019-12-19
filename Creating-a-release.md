@@ -1,23 +1,23 @@
 ### Feature-freeze
 
-Once a release due date has been established the feature-freeze date should be communicated to all developers. Usually about 1 week prior to release.
+Once a release due date has been established, the feature-freeze date should be communicated to all developers. Usually about 1 week prior to release.
 
 ### Authors and contributors
 
 The main citation metadata is stored in the `CITATION.cff` file. The authors listed here should only contain the core contributors and the main PI(s).
 
-The `contributors.yaml` contains additional contributors who will be listed as part of the zenodo record, but would not be listed by name in citations.
+The `contributors.yaml` contains additional contributors who will be listed as part of the Zenodo record, but would not be listed by name in citations.
 
 ### Checklist
 
 * [ ] Create release branch (see instructions below).
 * [ ] Finalize changelog (review commits to ensure completeness).
-* [ ] Review and update `CITATION.cff` and `contributors.yaml`; update zenodo metadata with `./sync-zenodo-metadata.py`.
+* [ ] Review and update `CITATION.cff` and `contributors.yaml`; update Zenodo metadata with `./sync-zenodo-metadata.py`.
 * [ ] Draft release on GitHub (put changelog in description, see past releases for format).
 * [ ] Merge master into release branch.
 * [ ] Bump version with `bumpversion [patch|minor|major]` command.
 * [ ] Push release branch.
-* [ ] Check PyPI staging test package build and review README.
+* [ ] Check [TestPyPI](https://test.pypi.org/project/signac/) package builds and review README.
 * [ ] Apply any last minute changes if needed.
 * [ ] Publish release on GitHub.
 * [ ] Merge release branch into master (see instructions).
