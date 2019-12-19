@@ -17,16 +17,18 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Finalize changelog (review commits to ensure completeness).
 * [ ] Review and update `CITATION.cff` and `contributors.yaml`.
 * [ ] Update Zenodo metadata (`.zenodo.json`) by running `./.sync-zenodo-metadata.py --in-place`.
+* [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Draft release on GitHub (put changelog in description, see past releases for format). **Click "Save draft", not "Publish release" for now.**
 * [ ] Merge master into release branch.
 * [ ] Bump version with `bumpversion [patch|minor|major]` command.
 * [ ] Push release branch.
+* [ ] Create a pull request for the release branch.
 * [ ] Check [TestPyPI](https://test.pypi.org/project/signac/) package builds and review README.
 * [ ] Apply any last minute changes if needed.
-* [ ] Publish release on GitHub.
-* [ ] Merge release branch into master (see instructions).
-* [ ] Update conda-forge feedstock.
-* [ ] Check that the conda-packages have been updated.
+* [ ] Merge the release branch's pull request into `master` (see instructions).
+* [ ] Publish release on GitHub from `master` (which should be pointing to the commit from the merged PR).
+* [ ] Update [conda-forge feedstock](https://github.com/conda-forge/signac-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
+* [ ] Check that the conda packages have been updated.
 * [ ] Review and create Zenodo release (see instructions).
 
 ### Create release branch
