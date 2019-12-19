@@ -8,12 +8,16 @@ The main citation metadata is stored in the `CITATION.cff` file. The authors lis
 
 The `contributors.yaml` contains additional contributors who will be listed as part of the Zenodo record, but would not be listed by name in citations.
 
+### Notes
+`bumpversion` is configured to _not_ make a tag. GitHub's release tool will make the tag when you click "Publish Release."
+
 ### Checklist
 
 * [ ] Create release branch (see instructions below).
 * [ ] Finalize changelog (review commits to ensure completeness).
-* [ ] Review and update `CITATION.cff` and `contributors.yaml`; update Zenodo metadata with `./sync-zenodo-metadata.py`.
-* [ ] Draft release on GitHub (put changelog in description, see past releases for format).
+* [ ] Review and update `CITATION.cff` and `contributors.yaml`.
+* [ ] Update Zenodo metadata (`.zenodo.json`) by running `./.sync-zenodo-metadata.py --in-place`.
+* [ ] Draft release on GitHub (put changelog in description, see past releases for format). **Click "Save draft", not "Publish release" for now.**
 * [ ] Merge master into release branch.
 * [ ] Bump version with `bumpversion [patch|minor|major]` command.
 * [ ] Push release branch.
