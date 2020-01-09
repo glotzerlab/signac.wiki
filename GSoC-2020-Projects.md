@@ -25,4 +25,4 @@ We recommend that new contributors get started with a "good first issue" to acqu
 
 ## Mentors
 * Bradley Dice ([@bdice](http://github.com/bdice))
-* Bradley Dice ([@vyasr](http://github.com/vyasr))
+* Vyas Ramasubramani ([@vyasr](http://github.com/vyasr))
