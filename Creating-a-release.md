@@ -14,7 +14,8 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 ### Checklist
 
 * [ ] Create release branch (see instructions below).
-* [ ] Finalize changelog (review commits to ensure completeness).
+* [ ] Finalize changelog entries (review commits to ensure completeness).
+* [ ] Update version and release date in changelog.
 * [ ] Review and update `CITATION.cff` and `contributors.yaml`.
 * [ ] Update Zenodo metadata (`.zenodo.json`) by running `./.sync-zenodo-metadata.py --in-place`.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
