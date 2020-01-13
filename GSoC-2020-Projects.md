@@ -41,7 +41,7 @@ Workflows in **signac-flow** are defined using "conditions" (such as whether an 
 
 * Learn to automate and scale computational workflows from laptops to [the world's largest supercomputers](https://signac.io/development/2018/12/05/summit-workshop.html)
 * Improve your skills in designing user-centered APIs, working on collaborative teams, and using scientific Python
-* Work on a creative project that will be used by tons of users and scientific researchers
+* Work on a project that will be used by scientific researchers at institutions around the globe
 * We're friendly!
 
 ## Mentorship
