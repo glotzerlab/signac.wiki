@@ -17,7 +17,7 @@ To learn more about **signac**, check out the [**signac** website](https://signa
 
 Above all else, we are looking for an enthusiastic student who is willing to learn and works well with our team. The **signac** framework is written in Python 3 and our organization relies on git, so basic familiarity in both Python and git is valuable. 
 
-We recommend you take a look at a "good first issue" to acquaint yourself with the project and our development process. 
+We recommend you take a look at a ["good first issue"](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+repo%3Aglotzerlab%2Fsignac+repo%3Aglotzerlab%2Fsignac-flow+repo%3Aglotzerlab%2Fsignac-dashboard+repo%3Aglotzerlab%2Fsignac-docs+repo%3Aglotzerlab%2Fsignac-examples&type=Issues) to acquaint yourself with the project and our development process.
 
 Note that the **signac** framework has a few separate repositories where issues are filed:
 
