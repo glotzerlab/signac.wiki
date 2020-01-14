@@ -30,12 +30,12 @@ The core of **signac** uses JSON files to track metadata like job state points a
 ## 2. Aggregation: Workflows on Groups of Jobs (signac-flow)
 
 ### Abstract
-Many **signac** workspaces are designed as multi-dimensional parameter sweeps, and grouping jobs according to common state point parameters is necessary for tasks like making plots that average over replicates or have multi-dimensional axes. Currently all operations operate on one job. In this project, you will enable users to create and execute operations that accept multiple jobs as input, via job queries or manually-constructed lists. This will greatly improve the power of workflows in the **signac** framework.
+Many **signac** workspaces are designed as multi-dimensional parameter sweeps, and grouping jobs according to common state point parameters is necessary for tasks like making plots that average over replicates or have multi-dimensional axes. Currently all operations operate on one job. In this project, you will enable users to create and execute operations that accept multiple jobs as input, via job queries or manually-constructed lists. This will greatly improve the power of workflows in the **signac** framework. Previous work resulted in a [draft of this feature](https://github.com/glotzerlab/signac-flow/pull/52), which will need to be updated substantially to account for other changes in the **signac-flow** execution model.
 
 ## 3. Resolve Workflow Dependencies Automatically (signac-flow)
 
 ### Abstract
-Workflows in **signac-flow** are defined using "conditions" (such as whether an output file exists) that determine what operations to run. Recent work on **signac-flow** has enabled automatic detection of the dependency graph, to know when an operation depends on another operation running first. In this project, you will make it possible to automatically perform an operation's dependencies before executing the desired operation. This helps with applications such as active learning over a data space, as well as enhancing the user experience for complicated workflows.
+Workflows in **signac-flow** are defined using "conditions" (such as whether an output file exists) that determine what operations to run. Recent work on **signac-flow** has enabled [automatic detection of the dependency graph](https://github.com/glotzerlab/signac-flow/pull/178), to know when an operation depends on another operation running first. In this project, you will make it possible to automatically perform an operation's dependencies before executing the desired operation. This helps with applications such as active learning over a data space, as well as enhancing the user experience for complicated workflows.
 
 ## Why work on **signac**?
 
