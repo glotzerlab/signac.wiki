@@ -15,7 +15,8 @@ To learn more about **signac**, check out the [**signac** website](https://signa
 
 ## Who we are looking for
 
-Above all else, we are looking for an enthusiastic student who is willing to learn and works well with our team. The **signac** framework is written in Python 3 and our organization relies on git, so familiarity (or a strong interest!) in both Python and git is valuable. 
+Above all else, we are looking for an enthusiastic student who is willing to learn and works well with our team. The **signac** framework is written in Python 3 and our organization relies on git, so basic familiarity in both Python and git is valuable. 
+
 We recommend you take a look at a "good first issue" to acquaint yourself with the project and our development process. 
 
 Note that the **signac** framework has a few separate repositories where issues are filed:
@@ -48,7 +49,7 @@ Workflows in **signac-flow** are defined using "conditions" (such as whether an 
 * Learn to automate and scale computational workflows from laptops to [the world's largest supercomputers](https://signac.io/development/2018/12/05/summit-workshop.html)
 * Improve your skills in designing user-centered APIs, working on collaborative teams, and using scientific Python
 * Work on a project that will be used by scientific researchers at institutions around the globe
-* We're friendly!
+* Work with a friendly team!
 
 ## Mentorship
 
