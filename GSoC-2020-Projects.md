@@ -32,7 +32,13 @@ Note that the **signac** framework has a few separate repositories where issues 
 ## 1. Improve Synced Data Structures (signac)
 
 ### Abstract
-The core of **signac** uses JSON files to track metadata like job state points and job documents. This data is available for the user to read and modify through a synchronization mechanism that allows user modifications to be written back to disk. In this project, you will work to improve **signac**'s internal synced data structures to enhance the design, API, and performance.
+The core functionality of **signac** is the management of a database on the filesystem. The metadata associated with this database is stored in the job state point and document JSON files, which are distributed throughout the database in the subdirectories corresponding to their data points. One of **signac**'s core features is the ability to interact with these metadata in a Pythonic manner, which it accomplishes by extending standard Python classes like dicts and lists to transparently synchronize user modifications to the data structure with a file on disk. For instance, the job statepoint acts just like a dictionary, except that all changes are automatically tracked in a `signac_statepoint.json` file.
+
+In this project, you will work to improve **signac**'s internal synced data structures to enhance the design, API, and performance. There are 3 overarching goals for this project.
+
+1. The first goal is to enable the use of different back-ends for synchronization. Currently, all synced objects are synchronized to JSON files, but depending on the specific use-case a user might benefit from using a different back-end, such as a pickled file or even a centralized database index file (e.g. an sqlite database).
+2. The second major goal of this redesign is to extend the synchronization to a broader set of data types. **signac** was originally designed to support synchronized dictionaries, and while that functionality has been extended to support the nesting of lists within these dictionaries, redesigning for first-class support for direct synchronization of various data structures should help us develop a cleaner API and avoid subtle bugs.
+3. The third major goal is to improve our support for buffering, which should substantially improve performance. Originally , **signac** always immediately synchronized changes to files, so every operation that mutated a synced dictionary would result in a file write. As the demand for larger data spaces increased, we implemented some buffering features to improve the performance by reducing disk I/O. However, rewriting the buffering support in **signac** from the ground up should allow us to substantially improve the performance of the code while ensure data coherency.
 
 ## 2. Aggregation: Workflows on Groups of Jobs (signac-flow)
 
