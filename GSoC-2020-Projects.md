@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This page contains project ideas for students applying to the Google Summer of Code 2020. We recommend that prospective students [join our Slack workspace](https://join.slack.com/t/signac/shared_invite/enQtNzk2MTUxNjU5ODkzLWM1NDFmMzRmMTA2MjFlN2ZiOTQ4MDBjNmIwMmM4YTgyZTQ1ODFkMGNhZTc5M2IwMmE1MWJiOTliN2Y2Y2M3ZDY) to discuss project proposals. Be sure to read our [Code of Conduct](https://signac.io/conduct/) - respect is important and you will be working with a team from many backgrounds.
+This page contains project ideas for students applying to the [Google Summer of Code](https://summerofcode.withgoogle.com/) 2020. We recommend that prospective students [join our Slack workspace](https://join.slack.com/t/signac/shared_invite/enQtNzk2MTUxNjU5ODkzLWM1NDFmMzRmMTA2MjFlN2ZiOTQ4MDBjNmIwMmM4YTgyZTQ1ODFkMGNhZTc5M2IwMmE1MWJiOTliN2Y2Y2M3ZDY) to discuss project proposals. Be sure to read our [Code of Conduct](https://signac.io/conduct/) - respect is important and you will be working with a team from many backgrounds.
 
 ## signac Summary
 
