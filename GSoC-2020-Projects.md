@@ -61,7 +61,7 @@ Workflows in **signac-flow** are defined using "conditions" (such as whether an 
 
 ## Mentorship
 
-Our development is distributed across 5+ time zones, and we have an active [Slack workspace](https://join.slack.com/t/signac/shared_invite/enQtNzk2MTUxNjU5ODkzLWM1NDFmMzRmMTA2MjFlN2ZiOTQ4MDBjNmIwMmM4YTgyZTQ1ODFkMGNhZTc5M2IwMmE1MWJiOTliN2Y2Y2M3ZDY), biweekly video calls, and biweekly development "sprints" to coordinate our efforts.
+Our development team is distributed across several time zones, and we have an active [Slack workspace](https://join.slack.com/t/signac/shared_invite/enQtNzk2MTUxNjU5ODkzLWM1NDFmMzRmMTA2MjFlN2ZiOTQ4MDBjNmIwMmM4YTgyZTQ1ODFkMGNhZTc5M2IwMmE1MWJiOTliN2Y2Y2M3ZDY), biweekly video calls, and biweekly development "sprints" to coordinate our efforts.
 
 * Bradley Dice ([@bdice](http://github.com/bdice))
 * Vyas Ramasubramani ([@vyasr](http://github.com/vyasr))
