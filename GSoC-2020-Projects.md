@@ -67,3 +67,4 @@ Our development is distributed across 5+ time zones, and we have an active [Slac
 * Vyas Ramasubramani ([@vyasr](http://github.com/vyasr))
 * Alyssa Travitz ([@atravitz](http://github.com/atravitz))
 * Mike Henry ([@mikemhenry](https://github.com/mikemhenry))
+* Brandon Butler ([@b-butler](https://github.com/b-butler))
