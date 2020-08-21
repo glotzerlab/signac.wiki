@@ -43,6 +43,7 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] **[not for hotfix]** Merge the release branch's pull request into `master` (see instructions).
 * [ ] **[not for hotfix]** Publish release on GitHub from `master` (which should be pointing to the commit from the merged PR).
 * [ ] **[hotfix]** Publish release on GitHub from the release branch.
+* [ ] Check that the [PyPI](https://pypi.org/project/signac/) package has been updated.
 * [ ] Update [conda-forge feedstock](https://github.com/conda-forge/signac-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
 * [ ] Check that the conda packages have been updated.
 * [ ] Review and create Zenodo release (see instructions).
