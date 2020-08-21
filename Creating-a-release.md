@@ -25,7 +25,7 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 ### Notes
 `bumpversion` is configured to _not_ make a tag. GitHub's release tool will make the tag when you click "Publish Release."
 
-### Checklist
+### Checklist (regular release)
 
 * [ ] Create release branch (see instructions below).
 * [ ] Finalize changelog entries (review commits to ensure completeness).
@@ -34,23 +34,44 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Update Zenodo metadata (`.zenodo.json`) by running `./.sync-zenodo-metadata.py --in-place`.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Draft release on GitHub (put changelog in description, see past releases for format). **Click "Save draft", not "Publish release" for now.**
-* [ ] **[not for hotfix]** Merge master into release branch.
+* [ ]  Merge master into release branch.
 * [ ] Bump version with `bumpversion [patch|minor|major]` command.
 * [ ] Push release branch.
 * [ ] Create a pull request for the release branch.
 * [ ] Check [TestPyPI](https://test.pypi.org/project/signac/) package builds and review README.
 * [ ] Apply any last minute changes if needed.
-* [ ] **[not for hotfix]** Merge the release branch's pull request into `master` (see instructions).
-* [ ] **[not for hotfix]** Publish release on GitHub from `master` (which should be pointing to the commit from the merged PR).
-* [ ] **[hotfix]** Publish release on GitHub from the release branch.
+* [ ] Merge the release branch's pull request into `master` (see instructions).
+* [ ] Publish release on GitHub from `master` (which should be pointing to the commit from the merged PR).
 * [ ] Check that the [PyPI](https://pypi.org/project/signac/) package has been updated.
 * [ ] Update [conda-forge feedstock](https://github.com/conda-forge/signac-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
 * [ ] Check that the conda packages have been updated.
 * [ ] Review and create Zenodo release (see instructions).
 
+### Checklist (hotfix release)
+
+_WARNING: INSTRUCTIONS FOR HOTFIX RELEASES ARE UNTESTED._
+
+* [ ] Create release branch (see instructions below)
+* [ ] Push release branch
+* [ ] Merge individual hotfixes from branches (`hotfix/issue-xxx`) via PRs
+* [ ] Finalize changelog entries (review commits to ensure completeness).
+* [ ] Review and update `CITATION.cff` and `contributors.yaml`.
+* [ ] Update Zenodo metadata (`.zenodo.json`) by running `./.sync-zenodo-metadata.py --in-place`.
+* [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
+* [ ] Draft release on GitHub (put changelog in description, see past releases for format). **Click "Save draft", not "Publish release" for now.**
+* [ ] Bump version with `bumpversion patch` command and push.
+* [ ] Check [TestPyPI](https://test.pypi.org/project/signac/) package builds and review README.
+* [ ] Apply any last minute changes if needed.
+* [ ] Publish release on GitHub directly from release branch
+* [ ] Check that the [PyPI](https://pypi.org/project/signac/) package has been updated.
+* [ ] Update [conda-forge feedstock](https://github.com/conda-forge/signac-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
+* [ ] Check that the conda packages have been updated.
+* [ ] Review and create Zenodo release (see instructions).
+* [ ] Resolve conflicts and merge the release branch's via pull request into `master` (see instructions).
+
 ### Create release branch
 
-#### Major/minor/regular patch releases:
+#### Regular release
 ```
 git fetch origin
 git checkout master
@@ -59,17 +80,18 @@ git checkout -b release/X.X.X
 git push -u origin release/X.X.X
 ```
 
-#### Hotfix releases
+#### Hotfix release
 ```
 git fetch origin
 git checkout <tag-from-which-to-create-patch-release>
 git pull
 git checkout -b release/X.X.X
+git commit --allow-empty -m "Create release branch for vX.X.X ."
 git push -u origin release/X.X.X
 ```
 
 ### Merge release branch
-**Does not apply to hotfix releases!**
+
 ```
 git checkout release/X.X.X
 git pull
