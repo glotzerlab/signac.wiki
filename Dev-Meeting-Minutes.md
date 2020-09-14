@@ -1,6 +1,41 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2020-09-14
+Notes by @mikemhenry
+
+- Helped Ramanish troubleshoot flow submission
+  - Cluster had `sbatch` and `qsub`in path, so flow didn't know it was supposed to use `sbatch`
+  - Ramanish submitted PR #[353](https://github.com/glotzerlab/signac-flow/pull/353) to support the Minnesota Supercomputing Institute at UMN
+
+- The signac project has multiple "support" channels 
+  - Gitter, Our slack, and the MoSDeF slack
+  - Hard to keep track of everything/eyes on everything
+  - Gitter pro: lower barrier of entry than slack
+  - No action taken
+
+- Google Summer of Code Wrap Up
+  - @vishav1771 / Synced Collections:
+    - Only one PR left [#363](https://github.com/glotzerlab/signac/pull/363)
+      - Followup discussion on slack + pull request
+  - @kidrahahjo / Aggregation:
+    - Error with [tests on CI](https://app.circleci.com/pipelines/github/glotzerlab/signac-flow/1528/workflows/72d5e3a2-3d80-429e-bf15-c68da925cf40/jobs/10641) that didn't appear locally with with PR [#335](https://github.com/glotzerlab/signac-flow/pull/335)
+      - Error now appears locally after cache was cleaned, working on root cause troubleshooting on slack
+
+- Roadmap for signac 2.0 and flow 1.0
+  - signac
+    - Remove everything that we have slowly been deprecating in 1.x
+    - Very little API breakage, most disruptive will likely be the requirement that keys cannot be `int` or `bool` 
+    - synced collections
+    - new backend options
+    - schema version and schema migration
+    - Let's put everything we think is needed for a 2.0 release in the project board [here](https://github.com/glotzerlab/signac/projects/2)
+  - flow
+    - Not as clear as signac (do we need hooks? is the API stable enough?)
+    - To work on this asynchronously we will put what we think should be in the 1.0 release [here](https://github.com/glotzerlab/signac-flow/projects/1) and in two weeks discuss   
+   
+
+
 ## 2020-08-31
 Notes by @bdice.
 
