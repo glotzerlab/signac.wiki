@@ -1,6 +1,29 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2020-09-28
+Notes by @mikemhenry
+
+- [hacktoberfest](https://hacktoberfest.digitalocean.com)
+  - See details [here](https://hacktoberfest.digitalocean.com/details#maintainers) for maintainers (we are ready to participate)
+  - Need to do a bit of research (@mikemhenry) to see what sorts of issues and pull requests we want to promote/label
+  - Make a blog post or wiki page describing projects participation
+  - Promote event on twitter
+
+- @kidrahahjo / Aggregation
+  - Will have main aggregation PR split into two smaller PRs by the end of the week
+  - Will make a push to the Directives PR (mostly doc changes) by the end of the day
+
+- `0.11.0` signac-flow release
+  - Finalize what should be _in_ the [`0.11.0` milestone](https://github.com/glotzerlab/signac-flow/milestone/11) by 2020-10-02.
+  - Make the `0.11.0` release by 2020-10-09
+
+- Longer Term signac and signac-flow goals
+  - signac project board [here](https://github.com/glotzerlab/signac/projects/2)
+  - signac-flow project board [here](https://github.com/glotzerlab/signac-flow/projects/1)
+  - Let's keep putting ideas on the project boards and then next meeting we can start refining.
+
+
 ## 2020-09-14
 Notes by @mikemhenry
 
