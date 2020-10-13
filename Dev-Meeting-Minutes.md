@@ -1,6 +1,22 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2020-10-12
+Notes by @vramasub
+
+- Discussed release 0.11. All the appropriate deprecations made it in.
+- The parallel buffering bug in signac-flow leads to problems when large data spaces overflow the buffer during parallel status updates. We need to think about ways to employ some sort of locking mechanism to make this parallel-safe.
+- Improving parallel performance
+	- Filtering is fast, but running flow itself is slow.
+	- Could make -n calls faster by terminating early rather than doing the entire project's worth of work before filtering the number of jobs to use.
+	- Should we document for users ways that it's super slow? At the moment it's not clear exactly what those are other than slow condition functions (which are already documented and possible to profile), maybe can add more in the future once we've optimized more.
+- Parallelization of status is not being used when run is called, so the run call is much slower right now. We should try and unify these more.
+	- We need to figure out the right abstraction layers
+	- We want to use the same status logic in run and submit, and ideally submit should take advantage of run as well.
+- We're going to try and finish up aggregation in the near term
+	- Vyas is going to review the open PR first, then send over to Bradley and Brandon.
+
+
 ## 2020-09-28
 Notes by @mikemhenry
 
