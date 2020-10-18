@@ -2,7 +2,8 @@ This page documents the list of services that need to be updated for new committ
 
 ### All-team / public resources
 - Access to GitHub repositories is managed via [signac-developers team](https://github.com/orgs/glotzerlab/teams/signac-developers)
-- Slack: signac.slack.com, [invitation link](https://signac.io/slack-invite/)
+- [Slack](signac.slack.com), [invitation link](https://signac.io/slack-invite/)
+- [Gitter](https://gitter.im/signac/Lobby)
 - [Google Calendar](https://calendar.google.com/calendar/b/1?cid=NnBmajNpbXJmYTg3aTI5aWNtbTkzZjNtaThAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) (also in [iCal format](https://calendar.google.com/calendar/ical/6pfj3imrfa87i29icmm93f3mi8%40group.calendar.google.com/public/basic.ics))
 
 ### Committers
