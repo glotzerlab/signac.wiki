@@ -1,19 +1,20 @@
-This page documents the list of services that new committers / maintainers need to be granted permissions for (or added to):
+This page documents the list of services that need to be updated for new committers / maintainers.
 
-All-team / public resources:
+### All-team / public resources:
 - Access to GitHub repositories is managed via [signac-developers team](https://github.com/orgs/glotzerlab/teams/signac-developers)
 - Slack: signac.slack.com, [invitation link](https://signac.io/slack-invite/)
 
-Committers:
+### Committers:
 - Update GitHub team access
-- Add to rotating project managers script (pinned in Slack committers channel)
+- Add to rotating project managers script (pinned in Slack committers channel).
 - Update rotations on calendar
 - Update website info
 
-Community Managers (committers that opt in):
+### Community Managers
+Any committer can be on the rotation list for the community manager role.
 - Twitter account access: [@signacdata](twitter.com/signacdata)
 
-Maintainers:
+### Maintainers
 - Update GitHub team access
 - Add to PyPI, TestPyPI, conda-forge project maintainers
 - Add to Gitter admins
