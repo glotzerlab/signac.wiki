@@ -21,6 +21,7 @@ Any committer can be on the rotation list for the community manager role.
 - Update GitHub team access
 - Add to PyPI, TestPyPI, conda-forge project maintainers
 - Add to Gitter admins
+- Add to ReadTheDocs admins
 - Update website info
 - NumFOCUS mailing lists
 - Update package citation information
