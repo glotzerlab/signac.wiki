@@ -1,10 +1,10 @@
 This page documents the list of services that need to be updated for new committers / maintainers.
 
-### All-team / public resources:
+### All-team / public resources
 - Access to GitHub repositories is managed via [signac-developers team](https://github.com/orgs/glotzerlab/teams/signac-developers)
 - Slack: signac.slack.com, [invitation link](https://signac.io/slack-invite/)
 
-### Committers:
+### Committers
 - Update GitHub team access
 - Add to rotating project managers script (pinned in Slack committers channel).
 - Update rotations on calendar
