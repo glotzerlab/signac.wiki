@@ -23,3 +23,4 @@ Any committer can be on the rotation list for the community manager role.
 - Update website info
 - NumFOCUS mailing lists
 - Update package citation information
+- Change Slack account type to "Workspace Owner"
