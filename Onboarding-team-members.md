@@ -8,7 +8,7 @@ This page documents the list of services that need to be updated for new committ
 
 ### Committers
 - Update GitHub team access
-- Add to rotating project managers script (pinned in Slack committers channel).
+- Add to [rotating project managers script](https://gist.github.com/bdice/541bab5b6cdf4d83ba2c095a6054cdb6).
 - Update rotations on calendar
 - Give write access to calendar
 - Update website info
@@ -25,5 +25,5 @@ Any committer can be on the rotation list for the community manager role.
 - Add to ReadTheDocs admins
 - Update website info
 - NumFOCUS mailing lists
-- Update package citation information
+- Update package citation information (the [CITATION.cff](https://github.com/glotzerlab/signac/blob/master/CITATION.cff) in the project root). 
 - Change Slack account type to "Workspace Owner"
