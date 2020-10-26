@@ -1,6 +1,18 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2020-10-26
+Notes by @vramasub
+
+- We need to improve discoverability of docs. Ideas:
+	- Include inheritance in things like JSONDict
+	- Add more links between different methods
+	- Look into whether it's possible to get code examples (in the documentation) to link to the API docs
+- If the job doc is not intended to store large quantities of data, we should maybe mention that more frequently because it otherwise might seem like the obvious thing to do. Consider adding a brief outline of the entire tutorial at the beginning to show what features exist and how they ought to be used.
+- Sometimes workflows inherit from FlowProject, while others directly add operations to FlowProject. We should probably be more consistent here, and we might also want to discuss that in best practices. We also need to address places where the old API (add_operation) and the new API (decorator) are used interchangeably in examples.
+- The command line interface for flow is much easier to use than the Python interface. This is somewhat by design, and as we improve the Python API it should get easier to work with, but we may need to improve the documentation as well to show more examples of using it.
+- Hardik and Brandon will have a longer discussion about the design of the operations in Python and making them directly runnable (as opposed to passing them to FlowProject methods).
+
 ## 2020-10-12
 Notes by @vramasub
 
