@@ -5,7 +5,7 @@ Typically collected by the [rotating Community Manager](https://signac.io/govern
 Notes by @vramasub
 
 - We need to improve discoverability of docs. Ideas:
-	- Include inheritance in things like JSONDict
+	- Include inheritance in things like JSONDict (created [PR #398](https://github.com/glotzerlab/signac/pull/398))
 	- Add more links between different methods
 	- Look into whether it's possible to get code examples (in the documentation) to link to the API docs
 - If the job doc is not intended to store large quantities of data, we should maybe mention that more frequently because it otherwise might seem like the obvious thing to do.
