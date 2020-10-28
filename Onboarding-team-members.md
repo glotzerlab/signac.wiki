@@ -25,5 +25,6 @@ Any committer can be on the rotation list for the community manager role.
 - Add to ReadTheDocs admins
 - Update website info
 - NumFOCUS mailing lists
+- Google Analytics for docs and signac.io
 - Update package citation information (the [CITATION.cff](https://github.com/glotzerlab/signac/blob/master/CITATION.cff) in the project root). 
 - Change Slack account type to "Workspace Owner"
