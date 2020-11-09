@@ -4,12 +4,12 @@ Typically collected by the [rotating Community Manager](https://signac.io/govern
 ## 2020-11-09
 Notes by @atravitz
 
-- pyupgrade [PR #413](https://github.com/glotzerlab/signac/pull/413)
+- pyupgrade ([PR #413](https://github.com/glotzerlab/signac/pull/413))
     - this draft should be a PR, include this and possibly black as well 
 
 - Brandon will present at 2 minute, pre-recorded poster presentation at MRS
 
-- Aggregation plans and timeline:
+- Aggregation plans and timeline ([PR #335](https://github.com/glotzerlab/signac-flow/pull/335)):
     - merge aggregation into `next` branch when first pass is done (treating everything as aggregates of one)
     - do refactoring to improve performance, all on the `next` branch
     - finalize aggregation on `next` then merge 
