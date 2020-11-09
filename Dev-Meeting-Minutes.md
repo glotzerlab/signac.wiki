@@ -8,6 +8,7 @@ Notes by @atravitz
     - this draft should be a PR, include this and possibly black as well 
 
 - Brandon will present at 2 minute, pre-recorded poster presentation at MRS
+    - make any edits/suggestions by tomorrow
 
 - Aggregation plans and timeline ([PR #335](https://github.com/glotzerlab/signac-flow/pull/335)):
     - merge aggregation into `next` branch when first pass is done (treating everything as aggregates of one)
