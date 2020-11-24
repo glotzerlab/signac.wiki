@@ -1,5 +1,21 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
+## 2020-11-23
+Notes by @atravitz
+
+- Brandon submitted talk to MRS, will put slides in the shared folder
+
+- Bradley did pre-commit upgrades: [linked here](https://github.com/glotzerlab/signac-flow/pull/366#issuecomment-731695450)
+
+- Aggregation and refactoring
+    - PR with all jobs being "aggregates of one" is now merged![PR #335](https://github.com/glotzerlab/signac-flow/pull/335))
+    - Next steps for code clean up: next 1-2 weeks
+        - look for places to make improvements and create issues
+        - Brandon mentioned removing single-use helper functions where they aren't necessary
+        - Vyas suggested looking at removing parallelization for clarity, this can be done as-needed 
+        - a good starting place is the [aggregation to-do list](https://github.com/glotzerlab/signac-flow/issues/362)
+
+- Next meeting: discuss signac 2.0 release
 
 ## 2020-11-09
 Notes by @atravitz
