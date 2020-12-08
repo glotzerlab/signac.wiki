@@ -7,3 +7,4 @@ For the signac community:
 
 For maintainers:
 * [Creating a release](Creating-a-release)
+* [Onboarding team members](Onboarding-team-members)
