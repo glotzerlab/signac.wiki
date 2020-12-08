@@ -6,7 +6,7 @@ Notes by @bdice
 
 - Spent most of the meeting discussing ongoing work to refactor and improve signac-flow by Bradley and Hardik.
 - [Discussed signac-flow #383](https://github.com/glotzerlab/signac-flow/pull/383#issuecomment-740110600).
-- Bradley asked some questions that came up while writing docs (many of the answers are also provided in [this comment](https://github.com/glotzerlab/signac-flow/pull/382#issuecomment-739679375))
+- Bradley asked some questions that came up while writing docs (from [this PR](https://github.com/glotzerlab/signac-flow/pull/382), many of the answers are also provided in [this comment](https://github.com/glotzerlab/signac-flow/pull/382#issuecomment-739679375))
   - Vyas and Brandon described the reasons for some current behaviors related to operations defined at the instance level and class level.
   - The `@operation` decorator defines operations at the class level, which are registered at the time of `FlowProject` instantiation. The `add_operation` method only adds instance-level methods. This code should probably be refactored a bit to make those designs clearer, and to prevent the possibility of creating conflicting names for operations/groups.
   - Immediate next steps: continue fixing up documentation, make a pass to deprecate public API that shouldn't be public.
