@@ -13,7 +13,7 @@ This page documents the list of services that need to be updated for new committ
 - Give write access to calendar
 - Update website info
 - Add to Box folder (note: need to check on how to provide access outside University of Michigan)
-- Update and share access to contact info sheet
+- Update and share access to signac Contact Information Google sheet
 
 ### Community Managers
 Any committer can be on the rotation list for the community manager role.
