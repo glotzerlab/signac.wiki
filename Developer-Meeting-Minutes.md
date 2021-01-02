@@ -6,7 +6,6 @@ Notes by @bdice
 
 - Discussed ongoing work on PRs.
 - signac-flow `next` will be merged into `master` once the performance is roughly equivalent. The status checking code is slow but running and submitting operations appears to be fine, from @bdice's tests.
-- 
 
 ## 2020-12-07
 Notes by @bdice
