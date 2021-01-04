@@ -1,6 +1,18 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-01-04
+Notes by @b-butler
+
+- Discussed year end signac tweet.
+  + Mentioned that we may want to store the information on how to get metrics for said tweet for future years.
+- Discussed why workspaces should be a subdirectory of the signac-flow project directory, and that some users would like to still be able to name the workspace directory.
+- Talked about how to address status checking performance in signac-flow `next`.
+  + Implement a bidirectional mapping for groups and their aggregates [signac-flow PR #415](https://github.com/glotzerlab/signac-flow/pull/415).
+  + Create a method for efficiently iterating over group, aggregate pairs.
+  + A general refactoring the status checking methods to include the first two points.
+- Creating more performance benchmarks for signac-flow to prevent drastic regressions in future PRs.
+
 ## 2020-12-21
 Notes by @bdice
 
