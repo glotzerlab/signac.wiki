@@ -1,6 +1,13 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-01-18
+Notes by @b-butler (with help from @cbkerr)
+
+- Discussed plan for next office hour (CI practices and testing our oldest supported dependencies).
+- We need to push on more extensive documentation with examples and tutorials without worrying to much about being _prescriptive_. We agreed to focus on this after finishing the two GSoC projects. An example is documenting `Project.to_dataframe` and having a tutorial on signac's integration with pandas.
+- Planned on releasing signac-flow v0.12 without user-facing aggregation but with the internals changed to allow for aggregation.
+
 ## 2021-01-04
 Notes by @b-butler
 
