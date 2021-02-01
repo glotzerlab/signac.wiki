@@ -1,6 +1,19 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-02-01
+Notes by @bdice
+
+- Planning to Google Meet for conferencing
+- @vyasr summarized synced collections
+- Discussed what else to do for signac 2.0
+  - Integrated query (#332)
+  - Re-organize internal files (`signac.rc`, etc. #197)
+  - Subpackage re-organization (everything in top level instead of `contrib`, `core`, `common`)
+- signac: We'll merge synced collections (#484) into master and use that as a testing ground
+- Discussed proposed signac-flow status output for aggregates from @kidrahahjo. @vyasr and @bdice and @mikemhenry are in support, in favor of combining tables.
+- signac-flow: refactoring `_AggregatesCursor` to use all aggregates.
+
 ## 2021-01-18
 Notes by @b-butler (with help from @cbkerr)
 
