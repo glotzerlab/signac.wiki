@@ -1,6 +1,26 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-02-15
+Notes by @bdice
+
+- Attendees: @bdice, @vyasr, @cbkerr, @atravitz, @tcmoore3, @kidrahahjo, @b-butler
+- First meeting on Google Meet. Everything was smooth.
+- We will move office hours 1 hour earlier (noon EST) to avoid conflicts for @cbkerr and others.
+- @atravitz leads discussion on docs:
+  - During office hours, we discussed creating a revised Concepts page
+  - Progressive steps of building the concept
+  - Keep audience in mind. Who would read the concept page?
+  - The Concepts page should convey aim/purpose, establish mental model, and introduce core terminology
+  - We already have many definitions in the topic guides but need more inter-linking
+  - Need to invite @klywang to future meetings, since she has [worked on diagrams](https://github.com/glotzerlab/signac-docs/issues/45)
+  - We are seeking input on and revisions of tutorial content from anyone who is interested!
+- @kidrahahjo asked about default directives for memory, walltime:
+  - We want to move towards using directives and deprecating CLI arguments
+  - Walltime directive support is probably incomplete
+  - Improves self-documenting behavior of the code
+  - Need to clearly document usage patterns for all directives, but especially memory/walltime
+
 ## 2021-02-01
 Notes by @bdice
 
