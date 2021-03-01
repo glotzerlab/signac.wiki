@@ -1,6 +1,23 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-03-01
+Notes by @mikemhenry
+
+- Attendees: @bdice, @cbkerr, @atravitz, @b-butler, @csadorf, @mikemhenry
+- Second meeting on Google Meet. Everything went smooth except for @csadorf had some audio issues at first.
+- Folder and file hierarchy for signac https://github.com/glotzerlab/signac/issues/197 
+  - Things that don't belong in source control will be in `.signac/` (shell history and 
+  - Project config `signac.rc` stays in root of project.
+- Information showed by status
+  - Show scheduler information and operation information https://github.com/glotzerlab/signac-flow/issues/472
+  - Have `-o` be short for `--operation`, not `--output-format` when filtering status check via CLI
+- dependabot protocol
+  - Aprove PR
+  - Turn on auto merge (squash)
+  - Wait for the bot to rebase and re-run CI
+  
+
 ## 2021-02-15
 Notes by @bdice
 
