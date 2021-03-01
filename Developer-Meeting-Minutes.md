@@ -9,7 +9,7 @@ Notes by @mikemhenry
 - Folder and file hierarchy for signac https://github.com/glotzerlab/signac/issues/197 
   - Things that don't belong in source control will be in `.signac/` (shell history and 
   - Project config `signac.rc` stays in root of project.
-- Information showed by status
+- Information shown by status
   - Show scheduler information and operation information https://github.com/glotzerlab/signac-flow/issues/472
   - Have `-o` be short for `--operation`, not `--output-format` when filtering status check via CLI
 - dependabot protocol
