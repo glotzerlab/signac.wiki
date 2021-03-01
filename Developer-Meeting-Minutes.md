@@ -10,7 +10,7 @@ Notes by @mikemhenry
   - Things that don't belong in source control will be in `.signac/` (shell history, state point cache, bundles from signac-flow)
   - Project config `signac.rc` stays in root of project.
 - Discussion on `signac_statepoints.json`:
-  - Deprecate `Project.write_statepoints` and `index` arguments throughout signac code base
+  - Deprecate `Project.write_statepoints`, `Project.read_statepoints`, and `index` arguments throughout signac code base
   - Repairs will be performed using `.signac_sp_cache.json.gz`, we should add recommendations to run `signac update-cache` or `Project.update_cache()` after initializing jobs.
 - Information shown by status
   - Show scheduler information and operation information https://github.com/glotzerlab/signac-flow/issues/472
