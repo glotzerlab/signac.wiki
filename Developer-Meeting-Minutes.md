@@ -5,53 +5,38 @@ Typically collected by the [rotating Community Manager](https://signac.io/govern
 ## 2021-03-15
 Meeting on Google Meet.
 
-Present: Corwin (notetaker), Brandon, Bradley, Alyssa, Simon, Hardik, Vyas
+Present: @cbkerr (notetaker), @b-butler, @bdice, @atravitz, @csadorf, @kidrahahjo, @vyasr
 
-1.  Signac 2.0
-    -   Vyas, Signac 2.0 requires resolving open issues on schema. See Vyas&rsquo;s long issue that includes decoupling signac from flow.
-    -   Bradley wants to do more deprecations on signac API soon.
-2.  [Bradley and Josh fixed threading issue last week.](https://github.com/glotzerlab/signac/pull/530)
+- signac 2.0
+  - Vyas: signac 2.0 requires resolving open issues on schema. See [issue #527](https://github.com/glotzerlab/signac/issues/527) that includes decoupling signac from flow.
+  - Bradley wants to do more deprecations on signac API soon.
+- Bradley and Josh fixed threading issue last week. See [issue #528](https://github.com/glotzerlab/signac/issues/528), [PR #529](https://github.com/glotzerlab/signac/pull/529), [PR #530](https://github.com/glotzerlab/signac/pull/530).
+  - `SyncedCollection` is meant to be thread safe, but locking needed to be lifted into `Job` class to accommodate lazy loading. The problem could occur when opening jobs by `id` when no state point is in the project cache.
+  - Simon asked if forking was needed to trigger? Answer: Problem could be reproduced without forking.
+  - Simon asked if the backend (`JSONCollection`) is truly thread safe if it requires management by the owner of the `JSONAttrDict` instance?
+  - Vyas beginning to describe, has connection issues. Each instance needs a reference to the same lock.
+  - Bradley's description: Collection instance locks prevent inconsistent data state between modifications. Locks at local job class prevent creation of multiple collection instances.
+  - Simon: Are locks associated with paths on file system? Bradley: Yes, but we don't use realpaths (with symlinks resolved) because it is expensive.
+  - Simon: Does the lock need a unique path? Will see the PR for this.
+- Work on [execution hooks](https://github.com/glotzerlab/signac-flow/pull/189) continues with Corwin and Kelly.
+- Bradley planning signac-flow release 0.13 this week for Bridges-2 support for containers. [Walltime PR #476](https://github.com/glotzerlab/signac-flow/pull/476) should be completed first. (Thanks Hardik!)
+- Hardik - figuring out how parallelization works within/between groups.
+- Hardik asks if we want labels for aggregation.
+  - Brandon agrees this makes sense.
+  - Bradley: We can follow the implementation of aggregators/groups for aggregators/label functions.
+    
+    Definitions for signac-flow:
+    - Bundling: submit multiple operations in one script (parallel or serial).
+    - Group: submit a set of operations even if dependencies are not met (evaluate dependencies at runtime, re-evaluate as operations are completed).
+    - Aggregation: run an operation on multiple jobs in the FlowProject. Used for analysis (The basic idea is `for job in jobs:`). The default aggregator creates aggregates of one job. Vyas suggests looking at [issue #274](https://github.com/glotzerlab/signac-flow/issues/274).
+    
+    Proposal from Bradley: Should label functions accept the aggregator as a decorator/argument? This would allow label functions to be treated like operations.
 
-    SyncedCollection meant to be thread safe, but fixed needed to be lifted into job class to accommodate lazy loading. The problem could occur when initializing jobs by ID without writing the dictionaries to disk.
-    
-    Simon, did you need cause forking to trigger?
-    Answer: Problem could be reproduced without forking.
-    
-    Simon, is the backend truly threadsafe if it requires management on the instance side?
-    (defs: backend=JSONCollection, instance=of JSONAttrDict)
-    
-    Vyas beginning to describe, has connection issues. Each instance needs a reference to the same lock.
-    
-    Bradley description:
-    Collection instance locks prevent inconsistent data state between modifications.
-    Locks at local job class prevent creation of multiple colletion level locks.
-    
-    Simon, Locks associated with paths on file system? Bradley: yes. We don&rsquo;t use real paths bc it&rsquo;s expensive.
-    (defs: path is what you expect, real path: resolve all symlinks)
-    
-    Simon, Does the lock need a unique path? Will see the PR for this.
-3.  Work on [execution hooks](https://github.com/glotzerlab/signac-flow/pull/189) continues with Corwin and Kelly.
-4.  Bradley planning flow release 0.13 this week for bridges 2 support for containers. [Walltime PR left](https://github.com/glotzerlab/signac-flow/pull/476) (Thanks Hardik!)
-5.  Hardik - figuring out how parallelization works within/between groups.
-6.  Hardik asks if we want labels for aggregation.
-    Brandon agrees this makes sense. Bradley: curent model is that labels are for job.
-    
-    Definitions for flow:
-    
-    -   Bundling: submit multiple operations in one script.
-    -   Group: submit a set of operations even if dependencies are not met (Sort of like user overriding dependencies).
-    -   Aggregation: run an operation on multiple jobs as part of the flow project. Used for analysis (The basic idea is `for job in jobs`). A single operation is an aggregation of 1 job. Vyas suggests looking at <https://github.com/glotzerlab/signac-flow/issues/274>)
-    
-    **Possible proposal from Bradley**: Should label functions accept the aggregator as an argument? This would allow label functions to be treated like operations.
-7.  Alyssa is working on glossary to go along with concepts page. We don&rsquo;t want people to have to search through multiple pages to figure out things. The process of writing a glossary is helpful for developers too. **[Take a look if you have a chance](https://docs.google.com/document/d/1_merhcK3ohas4IloE616yL7gypMRFcaQLh2oChExC7o/edit?pli=1#)**
-    
-    Key confusion from office hours: heterogeneous is good but not incoherent &#x2013;> More heterogenous parameter space examples need to be highlighted because requiring grid-based schemas is a sensible common limitation users might assume signac has.
-8.  Fun
-    -   Simon anecdote: Used signac to organize benchmarking for some software compatibility checking.
-9.  Vyas requests for Alyssa (on triage) to **prioritize triaging signac-flow issues**.
-10. We need to send out **numfocus updates this month**. Mike (@mikemhenry): expect a follow up in Slack.
-
-
+- Alyssa is working on glossary to go along with concepts page. We don't want people to have to search through multiple pages to figure out things. The process of writing a glossary is helpful for developers too. Take a look at [this Google Doc](https://docs.google.com/document/d/1_merhcK3ohas4IloE616yL7gypMRFcaQLh2oChExC7o/edit?pli=1#) if you have a chance.
+  - Key confusion from office hours: heterogeneous is good but not incoherent &#x2013;> More heterogenous parameter space examples need to be highlighted because users might (reasonably) assume that signac requires grid-based schemas with homogeneous keys.
+- Simon anecdote: Used signac to organize benchmarking for some software compatibility checking.
+- Vyas requests for Alyssa (on triage) to **prioritize triaging signac-flow issues**.
+- We need to send out NumFOCUS updates this month. Mike (@mikemhenry): expect a follow up in Slack.
 
 ## 2021-03-01
 Notes by @mikemhenry
