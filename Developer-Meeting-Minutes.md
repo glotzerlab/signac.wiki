@@ -1,6 +1,31 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-03-15
+Meeting on Google Meet.
+
+Present: @mikemhenry (notetaker), @klywang, @Charlottez112, @cbkerr, @b-butler, @bdice, @vyasr
+
+- Tabled for next meeting:
+  - [Issue #370 for signac-flow](https://github.com/glotzerlab/signac-flow/issues/370)
+  - Migration tasks for signac 2.0
+- Transitioning the project media/abstracts/presentations to either Google Drive or Dropbox (University of Michigan is not renewing their contract with Box)
+  - No strong objections to using Google Drive (personal accounts not enterprise) to store materials in a shared folder.
+    - @bdice will take the lead on this migration
+    - We will document how to use the drive on the wiki
+- New Role: Release Manager 
+  - @bdice is the de facto release manager for the signac project. We need to make this a rotating role (like triage and community manager) so that others are trained in cutting releases and he can take a well deserved break from this responsibility.
+  - The role will not be in charge of deciding when to make a release or what goes in the release, that will be determined at our developer meetings with input from all members of the project.
+  - @mikemhenry will add a draft of this role to the governance documentation
+  - We will also create an assistant release manager who will work with the release manager to be trained and take over their role after N releases. @b-butler will be the first assistant release manager.
+  - We will create a new PR template for release PRs that will include the checklist for creating a new release.
+  - At least the release manager or assistant release manager will need to be a maintainer to have access to some of the processes involved (for example pypi access)
+- The 0.13 release of flow has some issues. We will focus on fixing these issues/merging PRs for the 0.14 release before working on new features
+  - Memory PR: https://github.com/glotzerlab/signac-flow/pull/484
+  - Memory issue: https://github.com/glotzerlab/signac-flow/issues/482 
+  - Old `add_operation`  API broken: https://github.com/glotzerlab/signac-flow/issues/479
+  - Change default status_parallelization to process https://github.com/glotzerlab/signac-flow/pull/486
+
 
 ## 2021-03-15
 Meeting on Google Meet.
