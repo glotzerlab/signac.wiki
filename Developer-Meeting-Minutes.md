@@ -20,7 +20,7 @@ Present: @vyasr (notetaker), @mikemhenry, @b-butler, @bdice, @atravitz, @kidraha
   - @mikemhenry has an idea of how Zoom meetings can be set up so that people outside the organization can host the meeting. That would be worthwhile to set up to spread the load on meeting hosting.
   - The longer-term plan for meetings (and Slack) is NumFOCUS sponsorship, but we don't have a timeline for that right now.
 - Scipy Paper - @b-butler, @bdice
-  - Interested committers: @b-butler, @bdice, @atravitz, @kidrahahjo, @csadorf, @vyasr (don't remember if @mikemhenry expressed interest).
+  - Interested committers: @b-butler, @bdice, @atravitz, @kidrahahjo, @csadorf, @vyasr, and @mikemhenry.
   - Possible topics: groups, synced collections, aggregations, new governance, new templates/environments, 
 - CSV Talk - @atravitz
   - @atravitz is planning to present a higher-level view.
