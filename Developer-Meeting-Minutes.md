@@ -17,14 +17,14 @@ Present: @vyasr (notetaker), @mikemhenry, @b-butler, @bdice, @atravitz, @kidraha
   - @bdice is working on rewriting Jinja templates and will finish that up.
   - @kidrahahjo offered to help out with the `--only-incomplete-operations` bug, needs to touch base with @bdice on that.
   - We need to add regression tests for status output, probably in the style of our testing of submission scripts. We'll target this for 0.15 (see #435).
-  - @vyasr is planning to work on schema migration. @alyssa offered to help out or to find help if there are good intermediate steps.
+  - @vyasr is planning to work on schema migration. @atravitz offered to help out or to find help if there are good intermediate steps.
   - We'll try to squeeze in Expanse template (@cbkerr is working on it), but it's not a must and can be pushed to 0.15.
   - Main upcoming feature is aggregation. We'll have a follow-up meeting next Monday at the same time to discuss next steps. Aggregation will be targeted at 0.15.
 - Meetings
   - Still planning to move to Zoom, @bdice is taking care of that for the moment.
   - @mikemhenry has an idea of how Zoom meetings can be set up so that people outside the organization can host the meeting. That would be worthwhile to set up to spread the load on meeting hosting.
   - The longer-term plan for meetings (and Slack) is NumFOCUS sponsorship, but we don't have a timeline for that right now.
-- Scipy Paper - @b-butler, @bdice
+- SciPy Paper - @b-butler, @bdice
   - Interested committers: @b-butler, @bdice, @atravitz, @kidrahahjo, @csadorf, @vyasr, and @mikemhenry.
   - Possible topics: groups, synced collections, aggregations, new governance, new templates/environments, 
 - CSV Talk - @atravitz
