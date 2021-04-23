@@ -1,6 +1,11 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## Next Meeting: 2021-04-26
+
+Planned Agenda:
+- Discuss the new `operations.with_directives` feature and the associated documentation ([signac-flow#502](https://github.com/glotzerlab/signac-flow/pull/502) and [signac-docs#128](https://github.com/glotzerlab/signac-docs/pull/128)).
+
 ## 2021-04-12
 Meeting on Google Meet.
 
