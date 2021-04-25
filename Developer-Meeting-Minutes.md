@@ -5,6 +5,11 @@ Typically collected by the [rotating Community Manager](https://signac.io/govern
 
 Planned Agenda:
 - Discuss the new `operations.with_directives` feature and the associated documentation ([signac-flow#502](https://github.com/glotzerlab/signac-flow/pull/502) and [signac-docs#128](https://github.com/glotzerlab/signac-docs/pull/128)).
+- Determine what flow's schema version 2 should look like. Some specific questions:
+  - Should config be per-FlowProject rather than per signac project?
+  - If yes, should config information live in the class definition instead of in a separate config file?
+  - If the `project.py` file can be located anywhere rather than just in the signac project root, how do we keep the FlowProject's data associated with the FlowProject? In other words, where should data like the bundles be stored?
+  - Alternatively, should we be more restrictive about where `project.py` can be located?
 
 ## 2021-04-12
 Meeting on Google Meet.
