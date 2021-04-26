@@ -10,6 +10,7 @@ Planned Agenda:
   - If yes, should config information live in the class definition instead of in a separate config file?
   - If the `project.py` file can be located anywhere rather than just in the signac project root, how do we keep the FlowProject's data associated with the FlowProject? In other words, where should data like the bundles be stored?
   - Alternatively, should we be more restrictive about where `project.py` can be located?
+- Consider removal of signac project name in schema version 2.
 
 ## 2021-04-12
 Meeting on Google Meet.
