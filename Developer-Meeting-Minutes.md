@@ -1,16 +1,25 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
-## Next Meeting: 2021-04-26
+## 2021-04-26
+Meeting on Zoom.
 
-Planned Agenda:
-- Discuss the new `operations.with_directives` feature and the associated documentation ([signac-flow#502](https://github.com/glotzerlab/signac-flow/pull/502) and [signac-docs#128](https://github.com/glotzerlab/signac-docs/pull/128)).
-- Determine what flow's schema version 2 should look like. Some specific questions:
-  - Should config be per-FlowProject rather than per signac project?
-  - If yes, should config information live in the class definition instead of in a separate config file?
-  - If the `project.py` file can be located anywhere rather than just in the signac project root, how do we keep the FlowProject's data associated with the FlowProject? In other words, where should data like the bundles be stored?
-  - Alternatively, should we be more restrictive about where `project.py` can be located?
-- Consider removal of signac project name in schema version 2.
+Present: @vyasr (notetaker), @mikemhenry, @b-butler, @bdice, @atravitz, @kidrahahjo
+
+Signac Meeting Notes
+- Release 0.14:
+  -  is ready. @b-butler is the Assistant Release Manager this time around, so he's going to pair the release with @bdice
+  - The Expanse template is probably going to get skipped for this release. We'll target that at the next version.
+- operation directives
+  - We are considering deprecating the `directives` decorator in favor of `operation.with_directives` in the long run to make groups and operations more alike. However, we want a long deprecation period for that, and will probably target this at 1.0 and not sooner.
+  - Currently `@directives` accepts keyword arguments, whereas `group.directives` expects a dictionary. This inconsistency will become more obvious when `operation.with_directives` becomes a standard. Since `operation.with_directives` will require a dictionary like `group.with_directives`, we should verify our API choice here. The decision for groups was made very intentionally, but we've forgotten the reasons and want to remind ourselves.
+- We need to be more active about involving reviewers constructively. Committers need to be cognizant not to overload themselves by reviewing too many things they are assigned to. Gentle nudges of requested reviewers who are taking a while are encouraged (emphasis on gentle! We want to encourage them, not scare them off)
+- Schema changes
+  - Everyone is in favor of [removing signac project name](https://github.com/glotzerlab/signac/issues/541)
+  - Everyone is in favor of modifying the submission id for cluster jobs to use FlowProject class names in place of Signac project names. When we do this rename, we should take the opportunity to re-engineer the cluster job names to be as readable as possible. One suggestion was to put operation name closer to the beginning of the submission name for clarity.
+  - People seem generally in favor of storing all file data associated with a FlowProject in the signac project directory, rather than wherever project.py is.
+  - project.py probably can possibly still be located elsewhere, but we'll need to revisit that discussion later to figure out what caveats there are
+  - The full flow schema discussion is now documented on [#506](https://github.com/glotzerlab/signac-flow/issues/506)
 
 ## 2021-04-12
 Meeting on Google Meet.
