@@ -35,7 +35,7 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Update Zenodo metadata (`.zenodo.json`) by running `./.sync-zenodo-metadata.py --in-place`.
 * [ ] Update pre-commit hooks with `pre-commit autoupdate`.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
-* [ ] Draft release on GitHub: Go to the "Releases" page from the sidebar on the repo home page, and click "Draft a new release." Put the new changelog entries in the description, see past releases for formatting. **Click "Save draft", not "Publish release" for now.**
+* [ ] Draft release on GitHub: Go to the "Releases" page from the sidebar on the repo home page, and click "Draft a new release." Put the new changelog entries in the description, see past releases for formatting. Add the tag name `vX.Y.Z`. **Click "Save draft", not "Publish release" for now.**
 * [ ]  Merge master into release branch.
 * [ ] Bump version with `bumpversion [patch|minor|major]` command.
 * [ ] Push release branch.
@@ -79,8 +79,8 @@ _WARNING: INSTRUCTIONS FOR HOTFIX RELEASES ARE UNTESTED._
 git fetch origin
 git checkout master
 git pull
-git checkout -b release/X.X.X
-git push -u origin release/X.X.X
+git checkout -b release/X.Y.Z
+git push -u origin release/X.Y.Z
 ```
 
 #### Hotfix release
@@ -88,21 +88,21 @@ git push -u origin release/X.X.X
 git fetch origin
 git checkout <tag-from-which-to-create-patch-release>
 git pull
-git checkout -b release/X.X.X
-git commit --allow-empty -m "Create release branch for vX.X.X ."
-git push -u origin release/X.X.X
+git checkout -b release/X.Y.Z
+git commit --allow-empty -m "Create release branch for vX.Y.Z."
+git push -u origin release/X.Y.Z
 ```
 
 ### Merge release branch
 
 ```
-git checkout release/X.X.X
+git checkout release/X.Y.Z
 git pull
 git checkout master
 git pull
-git merge --no-ff release/X.X.X
+git merge --no-ff release/X.Y.Z
 git push
-git branch -d release/X.X.X
+git branch -d release/X.Y.Z
 ```
 
 ### Upload to Zenodo
@@ -110,5 +110,5 @@ git branch -d release/X.X.X
 In case that the automatic upload failed, please use the [upload-zenodo](https://github.com/csadorf/zenodo-upload) script:
 
 ```
-upload-zenodo glotzerlab signac vX.X.X --new-version --deposit-id 2594024
+upload-zenodo glotzerlab signac vX.Y.Z --new-version --deposit-id 2594024
 ```
