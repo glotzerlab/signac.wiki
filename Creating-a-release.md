@@ -37,7 +37,7 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Draft release on GitHub: Go to the "Releases" page from the sidebar on the repo home page, and click "Draft a new release." Put the new changelog entries in the description, see past releases for formatting. Add the tag name `vX.Y.Z`. **Click "Save draft", not "Publish release" for now.**
 * [ ]  Merge master into release branch.
-* [ ] Bump version with `bumpversion [patch|minor|major]` command.
+* [ ] Bump version with `bumpversion [patch|minor|major]` command. Bumpversion is configured NOT to make a tag. The tag will be made when the GitHub release is published.
 * [ ] Push release branch.
 * [ ] Create a pull request for the release branch.
 * [ ] Check [TestPyPI](https://test.pypi.org/project/signac/) package builds and review README.
