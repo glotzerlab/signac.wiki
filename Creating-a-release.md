@@ -27,6 +27,7 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 
 ### Checklist (regular release)
 
+* [ ] Review open pull requests, issues, and milestones. Before making a release, every issue or pull request assigned to that release version should be completed or moved to a later milestone. Additionally, all resolved issues and merged pull requests since the last release should be assigned to the current milestone. Some exceptions can be made for simplicity, e.g. automated updates from Dependabot don’t need to be assigned to the milestone.
 * [ ] Create release branch (see instructions below).
 * [ ] Finalize changelog entries (review commits to ensure completeness).
 * [ ] Update version and release date in changelog.
@@ -47,6 +48,7 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Update [conda-forge feedstock](https://github.com/conda-forge/signac-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
 * [ ] Check that the conda packages have been updated.
 * [ ] Review and create Zenodo release (see instructions).
+* [ ] Close the GitHub milestone.
 
 ### Checklist (hotfix release)
 
