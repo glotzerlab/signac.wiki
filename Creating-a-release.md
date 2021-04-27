@@ -47,7 +47,7 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Check that the [PyPI](https://pypi.org/project/signac/) package has been updated.
 * [ ] Update [conda-forge feedstock](https://github.com/conda-forge/signac-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
 * [ ] Check that the conda packages have been updated.
-* [ ] Review and create Zenodo release (see instructions).
+* [ ] Review and create Zenodo release for new major versions (see instructions).
 * [ ] Close the GitHub milestone.
 
 ### Checklist (hotfix release)
