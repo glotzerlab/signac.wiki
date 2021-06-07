@@ -14,7 +14,7 @@ Present: @bdice (notetaker), @atravitz, @klywang, @b-butler, @mikemhenry
 
 ## 2021-05
 
-Developer meetings this month were focused on content for the SciPy paper.
+Developer meetings this month were focused on content for the 2021 SciPy proceedings paper.
 
 ## 2021-04-26
 Meeting on Zoom.
