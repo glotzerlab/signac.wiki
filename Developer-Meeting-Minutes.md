@@ -1,6 +1,21 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-06-07
+
+Present: @bdice (notetaker), @atravitz, @klywang, @b-butler, @mikemhenry
+
+- Ready to release signac 1.7.0. (Release managers: @bdice and @b-butler)
+- signac-flow is mostly ready for 0.15 aside from aggregation.
+- Remaining aggregation tasks: refactor AggregatesCursor (@bdice), docs, examples.
+- Improve docs for templates (suggested by @atravitz). A tutorial or working code example would be better than the current text-heavy page. Perhaps show filesystem tree and file names for the existing code snippets.
+- @mikemhenry will prepare a guide for release manager duties.
+- @bdice explained motivation for [signac-flow PR #533](https://github.com/glotzerlab/signac-flow/pull/533), all seemed to be in favor of the design change.
+
+## 2021-05
+
+Developer meetings this month were focused on content for the SciPy paper.
+
 ## 2021-04-26
 Meeting on Zoom.
 
