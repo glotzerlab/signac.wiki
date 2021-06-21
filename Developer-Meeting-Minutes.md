@@ -1,6 +1,43 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-06-21
+
+Meeting on Zoom.
+
+Present: @atravitz, @b-butler, @bdice, @csadorf (note taker), @kidrahahjo, @mikemhenry
+
+- Questions about PR 544
+    - Bradley: Do operation functions need a name?
+    - Brandon: It is always possible to explicitly assing a name as part of the @operation decorator.
+    - Bradley: Using a lambda function, then defaults to operation name "lambda".
+    - It will be necessary to determine whether it is possible to detect lambdas.
+    - Bradley voices some concerns that we should not do much more function introspection.
+    - It will be tried to raise a `ValueError` when a lambda type function is provided, but no operation name.
+    
+- RuntimeError vs ValueError on FlowProject definition.
+    - Bradley recommends to convert the two instances of `RuntimeError` to `ValueError` to achieve consistency.
+    - It is proposed to introduce a custom error (e.g. `FlowProjectDefinitionError`) to make it even more explicit what is causing the issue.
+    - General agreement on the above points.
+   
+- PRs blocking the next (flow) release:
+    - signac-docs#122: Looks like the PR is stalled, Bradley is going to have a look at it.
+    - It would be nice to get those PRs merged and released so that all the topics covered at SciPy are released.
+    - PRs to merge with aggregation: 
+        - https://github.com/glotzerlab/signac-docs/pull/122
+        - https://github.com/glotzerlab/signac-examples/pull/15
+        - https://github.com/glotzerlab/signac-examples/pull/35
+        - https://github.com/glotzerlab/signac-examples/pull/36 
+    
+- Release management nodes
+    - Mike wrote up some notes on how to push releases for signac and signac-flow (https://docs.google.com/document/d/1qHUMQeFjG2GTSp5JHMHbVntFZPBpOuXFTRQT6nJi3tU/edit?usp=sharing)
+    - The idea is to always have a team of two, where one person knows how to do releases and teaches the other.
+    - Question about whether the responsiblity should be split by sub-project or not.
+    - The technical steps for releasing are basically identical between the sub-projects.
+    - However it might be difficult to convince people to take care of all sub-projects.
+    - According to Bradley and Brandon, actually making a release is not technically challenging at the moment.
+    - For now there will be only one release manager (plus assistant) for all sub-projects.
+
 ## 2021-06-07
 
 Present: @bdice (notetaker), @atravitz, @klywang, @b-butler, @mikemhenry
