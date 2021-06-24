@@ -40,12 +40,12 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Bump version with `bumpversion [patch|minor|major]` command. Bumpversion is configured NOT to make a tag. The tag will be made when the GitHub release is published.
 * [ ] Push release branch.
 * [ ] Create a pull request for the release branch.
-* [ ] Check [TestPyPI](https://test.pypi.org/project/signac/) package builds and review README.
+* [ ] Check **TestPyPi** ([signac](https://test.pypi.org/project/signac/), [signac-flow](https://test.pypi.org/project/signac-flow/)) package builds and review README.
 * [ ] Apply any last minute changes if needed.
 * [ ] Merge the release branch's pull request into `master` (see instructions).
 * [ ] Publish release on GitHub from `master` (which should be pointing to the commit from the merged PR).
-* [ ] Check that the [PyPI](https://pypi.org/project/signac/) package has been updated.
-* [ ] Update [conda-forge feedstock](https://github.com/conda-forge/signac-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
+* [ ] Check that the **PyPI** ([signac](https://pypi.org/project/signac/), [signac-flow](https://pypi.org/project/signac-flow/)) package has been updated.
+* [ ] Update **conda-forge feedstock** ([signac](https://github.com/conda-forge/signac-feedstock/), [signac-flow](https://github.com/conda-forge/signac-flow-feedstock/)). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
 * [ ] Check that the conda packages have been updated.
 * [ ] Review and create Zenodo release for new major versions (see instructions).
 * [ ] Close the GitHub milestone.
@@ -63,11 +63,11 @@ _WARNING: INSTRUCTIONS FOR HOTFIX RELEASES ARE UNTESTED._
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Draft release on GitHub (put changelog in description, see past releases for format). **Click "Save draft", not "Publish release" for now.**
 * [ ] Bump version with `bumpversion patch` command and push.
-* [ ] Check [TestPyPI](https://test.pypi.org/project/signac/) package builds and review README.
+* [ ] Check **TestPyPi** ([signac](https://test.pypi.org/project/signac/), [signac-flow](https://test.pypi.org/project/signac-flow/)) package builds and review README.
 * [ ] Apply any last minute changes if needed.
 * [ ] Publish release on GitHub directly from release branch
-* [ ] Check that the [PyPI](https://pypi.org/project/signac/) package has been updated.
-* [ ] Update [conda-forge feedstock](https://github.com/conda-forge/signac-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
+* [ ] Check that the **PyPI** ([signac](https://pypi.org/project/signac/), [signac-flow](https://pypi.org/project/signac-flow/)) package has been updated.
+* [ ] Update **conda-forge feedstock** ([signac](https://github.com/conda-forge/signac-feedstock/), [signac-flow](https://github.com/conda-forge/signac-flow-feedstock/)). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
 * [ ] Check that the conda packages have been updated.
 * [ ] Review and create Zenodo release (see instructions).
 * [ ] Resolve conflicts and merge the release branch's via pull request into `master` (see instructions).
