@@ -1,6 +1,23 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-07-19
+
+Meeting on Zoom.
+
+Present: @atravitz, @b-butler, @bdice, @cbkerr, @mikemhenry
+
+- Several of the committers/maintainers are in transitional periods. Thinking about long term maintenance of the package. The pace of new features is slowing.
+- signac 2.0
+  - @atravitz is going to look at removing deprecated code
+  - @bdice will help refactor core/contrib/common
+  - Need to identify a point person (@vyasr?) to guide the changes related to synced collections in 2.0
+- signac-flow
+  - Currently moving at a slow, steady pace. Needs continued investment for cluster templates and improved documentation.
+  - Major ongoing work: Hooks
+  - Keep developing the concrete mental model (docs, glossary)
+- @vyasr will update the rotating triage/community managers on the calendar
+
 ## 2021-06-21
 
 Meeting on Zoom.
