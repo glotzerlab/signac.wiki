@@ -1,6 +1,17 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-08-02
+
+Meeting on Zoom. Present: @atravitz, @b-butler, @bdice, @cbkerr, @vyasr.
+
+- Discussed some open work on signac 2.0.
+  - @bdice asked about issues [#588](https://github.com/glotzerlab/signac/issues/588) and [#590](https://github.com/glotzerlab/signac/issues/590).
+  - On #588, the discussion summary can be found in [this comment](https://github.com/glotzerlab/signac/issues/588#issuecomment-891244593).
+  - On #590, the discussion summary can be found in [this comment](https://github.com/glotzerlab/signac/issues/590#issuecomment-891293557).
+- Briefly discussed Expanse template [#537](https://github.com/glotzerlab/signac-flow/pull/537), which is ready to merge.
+- @cbkerr (Corwin Kerr) is our newest committer! @bdice will walk through the onboarding process with him this week.
+
 ## 2021-07-19
 
 Meeting on Zoom.
