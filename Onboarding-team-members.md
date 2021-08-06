@@ -13,6 +13,7 @@ This page documents the list of services that need to be updated for new committ
 - Update website info
 - Add to Dropbox folder (note: need to check on access outside University of Michigan)
 - Update and share access to signac Contact Information Google Sheet
+- Add to `#committers` Slack channel
 
 ### Community Managers
 Any committer can be on the rotation list for the community manager role.
@@ -27,4 +28,5 @@ Any committer can be on the rotation list for the community manager role.
 - Google Analytics for docs and signac.io
 - Update package citation information (the [CITATION.cff](https://github.com/glotzerlab/signac/blob/master/CITATION.cff) in the project root). 
 - Change Slack account type to "Workspace Owner"
+- Add to `#maintainers` Slack channel
 - Update MCommunity email groups (must be done by University of Michigan)
