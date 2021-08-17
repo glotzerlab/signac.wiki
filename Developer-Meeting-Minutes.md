@@ -1,6 +1,29 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-08-16
+
+Meeting on Zoom. Present: @atravitz, @b-butler, @bdice, @cbkerr, Alex Lee.
+
+- Discussed updates for NumFOCUS newsletter.
+- Reviewed open PRs for signac-flow and planned 0.16.0 release.
+  - `print_status` tests ([#562](https://github.com/glotzerlab/signac-flow/pull/562)) are in progress. The core tests are working and the PR just needs some cleanup.
+  - Drexel University Picotte template ([#561](https://github.com/glotzerlab/signac-flow/pull/561)) is ready to merge. One more review would be good.
+  - Groups in status check ([#548](https://github.com/glotzerlab/signac-flow/pull/548)) is paused until @bdice has time. Issue [#547](https://github.com/glotzerlab/signac-flow/issues/547) shows the proposed design.
+  - Raising errors for groups applied to non-operation functions ([#544](https://github.com/glotzerlab/signac-flow/pull/544)) needs a little bit more work but can be finished quickly and merged for 0.16.0.
+  - @klywang is continuing to work on execution hooks ([#508](https://github.com/glotzerlab/signac-flow/pull/508)).
+  - Schema versioning ([#504](https://github.com/glotzerlab/signac-flow/pull/504)) is waiting on @vyasr.
+  - Benchmarks / profiling ([#399](https://github.com/glotzerlab/signac-flow/pull/399)) is paused until @bdice has time.
+  - Issue [#559](https://github.com/glotzerlab/signac-flow/issues/559) discusses a problem where `DeprecationWarning`s are handled as errors. This needs a minimal reproduction when @bdice has time to make one (the issue describes steps to test).
+  - Issue [#543](https://github.com/glotzerlab/signac-flow/issues/543) (returning scheduler job ids from `FlowProject.submit`) was removed from milestone 0.16.0. It is a non-blocking feature request with clear steps for how to proceed in the issue, and should not block a release.
+- In signac-flow, the `cores_per_node` class variable is defined by several environements but is not used except in Summit.
+  - Should this information be in a template (Jinja) or an environment (Python)?
+  - Could we create a block for defining these kinds of variables in a template that would simplify extending the template logic?
+- Updates on signac (2.0)
+  - Planning to remove `Collection.main`, which seems unnecessary. As a note, the `Collection` class is only used once in `Project._find_job_ids` and once in `schema.py`'s `_build_job_statepoint_index`. The Collection instances are created and consumed within the scope of the function, so it may make sense to make `Collection` private (and perhaps to rename, to avoid confusion with the new `SyncedCollection` classes which are unrelated).
+  - @bdice noted an edge case with `Project.export_to` / `Project.import_from` failing when a signac `Project` has only one job with an empty state point `{}`. The automatic path detection returns an empty path, which puts the exported data at the top level of the exported archive. However, this doesn't work for the import function, which requires imported data to be in a directory. (Is this a bug in exporting or importing?)
+- @cbkerr will add a committer bio to the website this week.
+
 ## 2021-08-02
 
 Meeting on Zoom. Present: @atravitz, @b-butler, @bdice, @cbkerr, @vyasr.
