@@ -1,6 +1,24 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-08-30
+
+Meeting on Zoom.
+
+Present: @b-butler, @cbkerr, @vyasr, @csadorf, @kidrahahjo
+
+* Discussed triage manager function. Reaffirmed focus on delegating existing
+  tasks on existing PR's and issues rather than tackling all such tasks
+  individually.
+* Presented CodeTriage as a tool for encouraging contributions. No decision was
+  made on using it at the time.
+* Schema migration is on hold until @vyasr has the time to tackle it
+  ([#506](https://github.com/glotzerlab/signac-flow/issue/506),
+   [#527](https://github.com/glotzerlab/signac/issue/527)).
+* Discussed ([#270](https://github.com/glotzerlab/signac-flow/issue/270))
+  and plans to add intra-group parallelization.
+
+
 ## 2021-08-16
 
 Meeting on Zoom. Present: @atravitz, @b-butler, @bdice, @cbkerr, Alex Lee.
