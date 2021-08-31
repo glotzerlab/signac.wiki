@@ -13,9 +13,9 @@ Present: @b-butler, @cbkerr, @vyasr, @csadorf, @kidrahahjo
 * Presented CodeTriage as a tool for encouraging contributions. No decision was
   made on using it at the time.
 * Schema migration is on hold until @vyasr has the time to tackle it
-  ([#506](https://github.com/glotzerlab/signac-flow/issue/506),
-   [#527](https://github.com/glotzerlab/signac/issue/527)).
-* Discussed ([#270](https://github.com/glotzerlab/signac-flow/issue/270))
+  ([#506](https://github.com/glotzerlab/signac-flow/issues/506),
+   [#527](https://github.com/glotzerlab/signac/issues/527)).
+* Discussed ([#270](https://github.com/glotzerlab/signac-flow/issues/270))
   and plans to add intra-group parallelization.
 
 
