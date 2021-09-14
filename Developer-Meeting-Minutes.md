@@ -1,6 +1,19 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-09-13
+
+Meeting on Zoom. Present: @b-butler, @cbkerr, @vyasr, @bdice, @mikemhenry.
+
+* @cbkerr is now on the website :tada: 
+* Removing office hours
+  - Announce office hours deprecation in general channel
+  - Will make a weekly thread in support channel with a bot to invite people to schedule office hours
+* signac-flow and signac config
+  - FlowProject config should be cached and immutable upon instantiation
+  - Environment will read config from disk when instantiated, not when projected is instantiated. 
+  - Signac config cli api will control configuration for flow
+
 ## 2021-08-30
 
 Meeting on Zoom.
