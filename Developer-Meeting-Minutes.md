@@ -1,6 +1,16 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-09-27
+
+Meeting on Zoom. Present: @atravitz, @b-butler, @cbkerr, @vyasr, @bdice, @mikemhenry.
+
+* PR discussions/triage
+  - [flow pr #504](https://github.com/glotzerlab/signac-flow/pull/504) should we perform config file/schema validation? How can we validate a flow schema config without signac knowing about flow cofig options?
+  - [flow pr #562](https://github.com/glotzerlab/signac-flow/pull/562) remove pprofile since it is no longer supported & remove profile option
+  - [flow pr #548](https://github.com/glotzerlab/signac-flow/pull/548) closing in favor of desgine outlined in [flow issue 547](https://github.com/glotzerlab/signac-flow/issues/547#issuecomment-872404938)
+  - @atravitz will review hooks doc
+
 ## 2021-09-13
 
 Meeting on Zoom. Present: @b-butler, @cbkerr, @vyasr, @bdice, @mikemhenry.
