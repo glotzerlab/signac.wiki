@@ -1,6 +1,20 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2021-10-11
+
+Meeting on Zoom. Present: @cbkerr, @vyasr, @bdice, @atravitz, @b-butler
+
+- We'd like to add support for Python 3.10
+  - No need to actively drop Python 3.6 support
+  - CircleCI has a Python 3.10 image ready, we should be able to get that set up
+  - We're fine keeping additional support beyond NEP 29, but we should consistently _document_ that only NEP 29 is officially supported
+  - We want to make sure we are always testing all supported versions, so we need to maintain Python 3.7 testing even if it requires dependency version pinning after NEP 29 drops 3.7
+- We're going to move towards using asv for signac benchmarking. @bdice put together a nice demo.
+- signac 2.0 is progressing. Most non-config work is nearly done.
+
+
+
 ## 2021-09-27
 
 Meeting on Zoom. Present: @atravitz, @b-butler, @cbkerr, @vyasr, @bdice, @mikemhenry.
