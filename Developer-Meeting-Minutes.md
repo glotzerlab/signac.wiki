@@ -1,6 +1,16 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+
+## 2021-10-25
+
+Meeting on Zoom. Present: @cbkerr, @vyasr, @bdice, @atravitz, @b-butler, @mikemhenry, @bc118, @ramanishsingh
+
+- @cbkerr is presenting signac at APS.
+- @b-butler has made a number of PRs to roll out Python 3.10 support.
+- Helped @bc118 diagnose a late binding issue in dynamic operation generation.
+- Worked with @ramanishsingh to narrow down potential cluster scheduler issues causing nearly trivial operations to slow down.
+
 ## 2021-10-11
 
 Meeting on Zoom. Present: @cbkerr, @vyasr, @bdice, @atravitz, @b-butler
