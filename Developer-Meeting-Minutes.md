@@ -2,6 +2,21 @@
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
 
+## 2021-11-08
+Meeting on Zoom. Present: @atravitz, @bdice, @mikehenry, @cbkerr, @vyasr
+
+
+- @bdice is working on benchmarking PR, will add documentation for running benchmarking in the [Support and Development](https://docs.signac.io/projects/core/en/latest/support.html) section
+
+- @vyas schema migration for v2.0 
+    - ([Removing project id](https://github.com/glotzerlab/signac/issues/541) proposing providing passing project id as an optional argument as way to gently deprecate.
+    - discussing difficulty of migrating to new versions that include parameters not defined in prior versions (already addressed by how the constructor is defined)
+    
+
+-  @cbkerr: addressed some performance questions regarding ~1000 jobs
+
+
+
 ## 2021-10-25
 
 Meeting on Zoom. Present: @cbkerr, @vyasr, @bdice, @atravitz, @b-butler, @mikemhenry, @bc118, @ramanishsingh
