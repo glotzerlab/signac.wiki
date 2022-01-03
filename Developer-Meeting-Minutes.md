@@ -1,6 +1,23 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-01-03
+Meeting on Zoom. Present: @bdice, @b-butler, @cbkerr, @kidrahahjo
+
+- New Community Manager
+    - Manager roles stopped at the new year.
+    - Brandon Butler (@b-butler) will start this year as Community Manager.
+- New Release Manager
+    - Hardik (@kidrahahjo) will lead next release.
+    - Rights to push to release branch needs to be given to committers. @bdice said he would change rights.
+- Hooks
+    - Documentation ([docs #154](https://github.com/glotzerlab/signac-docs/pull/154)) needs to be merged before we can release flow v0.18.
+    - Implement hooks from ([flow #189](https://github.com/glotzerlab/signac-flow/pull/189)) in new PR using the actually merged hooks implementation.
+        - Do not both mutate and return project in `install_hooks` method.
+    - Add hook usage to `signac-examples`. Wait until specific hooks PR is created and merged.
+- Status
+    - Group status PR ([flow #593](https://github.com/glotzerlab/signac-flow/pull/593)) is ready. @bdice will look at benchmarks to ensure no performance regression.
+    - We need to test status with differences in eligibility and submission status. @b-butler will create an issue.
 
 ## 2021-11-08
 Meeting on Zoom. Present: @atravitz, @bdice, @mikehenry, @cbkerr, @vyasr
