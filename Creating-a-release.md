@@ -33,7 +33,6 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Update version and release date in changelog.
 * [ ] Review and update `CITATION.cff` and `contributors.yaml`.
 * [ ] Update Zenodo metadata (`.zenodo.json`) by running `./.sync-zenodo-metadata.py --in-place`.
-* [ ] Update pre-commit hooks with `pre-commit autoupdate`.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Draft release on GitHub: Go to the "Releases" page from the sidebar on the repo home page, and click "Draft a new release." Put the new changelog entries in the description, see past releases for formatting. Add the tag name `vX.Y.Z`. **Click "Save draft", not "Publish release" for now.**
 * [ ]  Merge master into release branch.
