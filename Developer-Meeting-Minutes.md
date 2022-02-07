@@ -1,6 +1,13 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-01-25
+Meeting on Zoom. Present: @bdice, @vysar, @atravitz, @b-butler, @cbkerr, @csadorf
+
+- To focus on quicker iteration, we should keep PRs modular and branch off other changes that develop during code review.
+- Plan to merge PRs for signac 2.0 close to given state to get moving towards release.
+- Need to release new versions of flow and signac to get bug fixes and other changes available to PyPI and conda.
+
 ## 2022-01-03
 Meeting on Zoom. Present: @bdice, @b-butler, @cbkerr, @kidrahahjo
 
