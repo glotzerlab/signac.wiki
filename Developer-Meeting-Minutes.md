@@ -1,6 +1,23 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-02-08
+Meeting on Zoom. Present: @bdice, @vyasr, @b-butler, @cbkerr, @csadorf, @kidrahahjo. Community manager: @bdice.
+
+- @Charlottez112 and @cbkerr show signac-dashboard demo of Project-level modules
+  - Planning a PR. The dashboard is early-stage development, so it's okay to have breaking changes.
+- Not planning to present at SciPy this year.
+- Google Summer of Code plans
+  - Feb. 7 - Feb. 21: application period for organizations. @vyasr will reach out to NumFOCUS.
+- Other package named signac
+  - No action recommended.
+- signac 2.0 work
+  - Keep scope of changes small in each PR.
+  - After [#667](https://github.com/glotzerlab/signac/pull/667), delete `Collection` in a single PR.
+  - Migration with directories [#654](https://github.com/glotzerlab/signac/pull/654) is merged into master
+  - Vyas is doing some schema changes and deprecations on master ([#675](https://github.com/glotzerlab/signac/pull/675), [#644](https://github.com/glotzerlab/signac/pull/644)), and some API changes ([#678](https://github.com/glotzerlab/signac/pull/678), [#677](https://github.com/glotzerlab/signac/pull/677), [#674](https://github.com/glotzerlab/signac/pull/674)),  on next
+  - Next steps: large PR [#643](https://github.com/glotzerlab/signac/pull/643) will probably be split into 5-6 smaller PRs
+
 ## 2022-01-25
 Meeting on Zoom. Present: @bdice, @vysar, @atravitz, @b-butler, @cbkerr, @csadorf
 
