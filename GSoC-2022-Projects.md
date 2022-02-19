@@ -29,35 +29,26 @@ Note that the **signac** framework has a few separate repositories where issues 
 
 # Projects
 
-## TBD
+## 1. Developing a RESTful Interface for Data Managed with signac
 
-We are currently writing our project proposals -- check back soon.
+The core functionality of signac is the management of a database on the filesystem. The database is called a _project_, and the items in the database are called _jobs_. Metadata associated with a job is stored in the job _state point_ and _document_ JSON files, which are distributed throughout the database in subdirectories corresponding to each job. One of signac's core features is the ability to interact with data and metadata through a Python API and a command-line interface (CLI). Users can perform standard database operations “create, read, update, delete” as well as execute search queries, import/export data, synchronize multiple projects, and create “views” using symbolic links.
 
-<!--
-## 1. Improve Synced Data Structures (signac)
+In this project, you will develop a new feature for the signac framework: a [REST API](https://en.wikipedia.org/wiki/Representational_state_transfer) that allows users to interface with a signac project through [HTTP requests like GET/PUT/POST/DELETE](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) in a similar way to the existing Python and CLI interfaces. There are 3 overarching goals for this project:
 
-### Abstract
-The core functionality of **signac** is the management of a database on the filesystem. The metadata associated with this database is stored in the job state point and document JSON files, which are distributed throughout the database in the subdirectories corresponding to their data points. One of **signac**'s core features is the ability to interact with these metadata in a Pythonic manner, which it accomplishes by extending standard Python classes like dicts and lists to transparently synchronize user modifications to the data structure with a file on disk. For instance, the job statepoint acts just like a dictionary, except that all changes are automatically tracked in a `signac_statepoint.json` file.
+1. Develop an [Internationalized Resource Identifier (IRI)](https://en.wikipedia.org/wiki/Internationalized_Resource_Identifier) schema for representing core signac data structures like projects, jobs, state points, and search queries over the project. This will serve as the basis for the REST API endpoints. For previous discussions of this, see [#96](https://github.com/glotzerlab/signac/issues/96) and [#189](https://github.com/glotzerlab/signac/pull/189). The addition of IRIs will allow provenance tracking and stable cross-links between signac data structures, strengthening the framework’s core abilities to manage, track, and archive research data.
+2. Using an industry standard Python API framework (such as [FastAPI](https://fastapi.tiangolo.com/)), implement, document, and test an application that can respond to requests for data from signac projects with data in a standard format, such as [JSON](https://en.wikipedia.org/wiki/JSON) (signac already uses JSON internally). This API will be documented with Sphinx and tested with pytest, like the existing Python and CLI interfaces.
+3. Build an example client for the REST API that demonstrates its features. This can be simple, using a library like requests, or a web-based application if time allows.
 
-In this project, you will work to improve **signac**'s internal synced data structures to enhance the design, API, and performance. There are 3 overarching goals for this project.
+## 2. Refactoring signac-flow API
 
-1. The first goal is to enable the use of different back-ends for synchronization. Currently, all synced objects are synchronized to JSON files, but depending on the specific use-case a user might benefit from using a different back-end, such as a pickled file or even a centralized database index file (e.g. an sqlite database).
-2. The second major goal of this redesign is to extend the synchronization to a broader set of data types. **signac** was originally designed to support synchronized dictionaries, and while that functionality has been extended to support the nesting of lists within these dictionaries, redesigning for first-class support for direct synchronization of various data structures should help us develop a cleaner API and avoid subtle bugs.
-3. The third major goal is to improve our support for buffering, which should substantially improve performance. Originally , **signac** always immediately synchronized changes to files, so every operation that mutated a synced dictionary would result in a file write. As the demand for larger data spaces increased, we implemented some buffering features to improve the performance by reducing disk I/O. However, rewriting the buffering support in **signac** from the ground up should allow us to substantially improve the performance of the code while ensure data coherency.
+The signac-flow workflow model is designed around the concept of _operations_ acting on jobs. It relies on signac to manage job data, allowing signac-flow to focus on workflow definition and execution. Recent expansions of this model have enabled _groups_ of multiple operations to act on jobs, as well as operations that can act on _aggregates_ of multiple jobs. Specific operation requirements (such as the required number of CPUs or GPUs to run on) are expressed using _directives_, while the execution graph itself (e.g. operation A must be completed before operation B) is expressed using _conditions_. All of these core concepts -- operations, groups, aggregates, directives, and conditions -- are defined using a convenient and expressive [decorator](https://docs.python.org/3/reference/compound_stmts.html#function-definitions)-based API. However, the expansion of the workflow model has exposed some limitations with this API, particularly with respect to the fragility of composing many decorators that each have their own set of options.
 
-## 2. Aggregation: Workflows on Groups of Jobs (signac-flow)
+In this project, you will enable users to define workflows leveraging the expressive and powerful features of the signac-flow framework with a more succinct and readable syntax. The three major goals of this project are:
 
-### Abstract
-The **signac** data and workflow model is primarily designed around the concept of operations acting on jobs, where the management of the job's data is handled by the **signac** package and the workflow definition and execution is handled by **signac-flow**. The current workflow model treats operations as always acting on single jobs. However, **signac** is frequently used for multi-dimensional parameter sweeps where analyses typically involve grouping jobs according to common state point parameters, for instance to make plots that average over replicas. As a result, operating on multiple jobs at once is a highly desirable feature.
+1. Study the design constraints of the existing API. Some known issues and design flaws include: decorator ordering (discussed in [#600](https://github.com/glotzerlab/signac-flow/issues/600) and [#538](https://github.com/glotzerlab/signac-flow/issues/538)), limited ability to re-use operation decorator logic, problems in combining module-level decorators and Project-level decorators, inability to cache the results of condition functions ([#125](https://github.com/glotzerlab/signac-flow/issues/125)), and internal complexity with operator/group registration ([#237](https://github.com/glotzerlab/signac-flow/issues/237)).
+2. Design a new API, which may be based on the existing proposals in [#600](https://github.com/glotzerlab/signac-flow/issues/600). The final API design will be developed with GSoC mentors and other members of the signac development team. The API should focus on addressing user needs such as reducing complexity for first-time users while continuing to enable the expressive and powerful features of the framework. The new API will be documented with [Sphinx](https://www.sphinx-doc.org/en/master/) and tested with [pytest](https://docs.pytest.org/en/stable/contents.html), like the existing features of the package.
+3. Develop [Jupyter notebook](https://jupyter.org/) examples and updated tutorials to reflect the new API design.
 
-In this project, you will enable users to create and execute operations that accept multiple jobs as input, via job queries or manually-constructed lists. This will greatly improve the power of workflows in the **signac** framework. Previous work resulted in a [draft of this feature](https://github.com/glotzerlab/signac-flow/pull/52), which will need to be updated substantially to account for other changes in the **signac-flow** execution model.
-
-## 3. Resolve Workflow Dependencies Automatically (signac-flow)
-
-### Abstract
-Workflows in **signac-flow** are defined using "conditions" (such as whether an output file exists) that determine what operations to run. Workflows defined by **signac-flow** implicitly define a directed acyclic graph, i.e. a sequence of operations that are connected by their conditions. The definition is implicit because such conditions are encoded by arbitrary functions rather than by directly indicating that one operation precedes another; however, recent work on **signac-flow** enabled [the automatic detection of the dependency graph](https://github.com/glotzerlab/signac-flow/pull/178). As a result, it is now possible to determine when an operation depends on another operation running first. In this project, you will make it possible to automatically execute an operation's dependencies before running the desired operation. This helps with applications such as active learning over a data space, as well as enhancing the user experience for complicated workflows where a user can request that an operation be run without having to determine all the other operations that must be run first to satisfy its preconditions.
-
--->
 
 ## Why work on **signac**?
 
@@ -70,10 +61,9 @@ Workflows in **signac-flow** are defined using "conditions" (such as whether an 
 
 Our development team is distributed across several time zones, and we have an active [Slack workspace](https://join.slack.com/t/signac/shared_invite/enQtNzk2MTUxNjU5ODkzLWM1NDFmMzRmMTA2MjFlN2ZiOTQ4MDBjNmIwMmM4YTgyZTQ1ODFkMGNhZTc5M2IwMmE1MWJiOTliN2Y2Y2M3ZDY), biweekly video calls, and biweekly development "sprints" to coordinate our efforts.
 
-<!--
 * Bradley Dice ([@bdice](http://github.com/bdice))
-* Vyas Ramasubramani ([@vyasr](http://github.com/vyasr))
-* Alyssa Travitz ([@atravitz](http://github.com/atravitz))
-* Mike Henry ([@mikemhenry](https://github.com/mikemhenry))
 * Brandon Butler ([@b-butler](https://github.com/b-butler))
--->
+* Mike Henry ([@mikemhenry](https://github.com/mikemhenry))
+* Hardik Ohja ([@kidrahahjo](https://github.com/kidrahahjo))
+* Carl Simon Adorf ([@csadorf](https://github.com/csadorf))
+* Vyas Ramasubramani ([@vyasr](http://github.com/vyasr))
