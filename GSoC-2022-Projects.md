@@ -64,6 +64,6 @@ Our development team is distributed across several time zones, and we have an ac
 * Bradley Dice ([@bdice](http://github.com/bdice))
 * Brandon Butler ([@b-butler](https://github.com/b-butler))
 * Mike Henry ([@mikemhenry](https://github.com/mikemhenry))
-* Hardik Ohja ([@kidrahahjo](https://github.com/kidrahahjo))
+* Hardik Ojha ([@kidrahahjo](https://github.com/kidrahahjo))
 * Carl Simon Adorf ([@csadorf](https://github.com/csadorf))
 * Vyas Ramasubramani ([@vyasr](http://github.com/vyasr))
