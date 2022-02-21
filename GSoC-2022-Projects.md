@@ -29,7 +29,7 @@ Note that the **signac** framework has a few separate repositories where issues 
 
 # Projects
 
-## 1. **Medium**: Developing a RESTful Interface for Data Managed with signac
+## 1. **Medium (175 hours)**: Developing a RESTful Interface for Data Managed with signac
 
 The core functionality of signac is the management of a database on the filesystem. The database is called a _project_, and the items in the database are called _jobs_. Metadata associated with a job is stored in the job _state point_ and _document_ JSON files, which are distributed throughout the database in subdirectories corresponding to each job. One of signac's core features is the ability to interact with data and metadata through a Python API and a command-line interface (CLI). Users can perform standard database operations “create, read, update, delete” as well as execute search queries, import/export data, synchronize multiple projects, and create “views” using symbolic links.
 
@@ -39,7 +39,7 @@ In this project, you will develop a new feature for the signac framework: a [RES
 2. Using an industry standard Python API framework (such as [FastAPI](https://fastapi.tiangolo.com/)), implement, document, and test an application that can respond to requests for data from signac projects with data in a standard format, such as [JSON](https://en.wikipedia.org/wiki/JSON) (signac already uses JSON internally). This API will be documented with Sphinx and tested with pytest, like the existing Python and CLI interfaces.
 3. Build an example client for the REST API that demonstrates its features. This can be simple, using a library like requests, or a web-based application if time allows.
 
-## 2. **Medium**: Refactoring signac-flow API
+## 2. **Medium (175 hours)**: Refactoring signac-flow API
 
 Note: This project can easily be scaled up to a large project if the applicant is interested in one.
 
