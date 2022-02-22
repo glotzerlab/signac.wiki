@@ -39,7 +39,7 @@ In this project, you will develop a new feature for the signac framework: a [RES
 2. Using an industry standard Python API framework (such as [FastAPI](https://fastapi.tiangolo.com/)), implement, document, and test an application that can respond to requests for data from signac projects with data in a standard format, such as [JSON](https://en.wikipedia.org/wiki/JSON) (signac already uses JSON internally). This API will be documented with Sphinx and tested with pytest, like the existing Python and CLI interfaces.
 3. Build an example client for the REST API that demonstrates its features. This can be simple, using a library like requests, or a web-based application if time allows.
 
-## 2. **Medium (175 hours)**: Refactoring signac-flow API
+## 2. **Medium (175 hours)**: Revising the signac-flow API
 
 Note: This project can easily be scaled up to a large project if the applicant is interested in one.
 
