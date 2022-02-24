@@ -1,5 +1,13 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
+## 2022-02-22
+Meeting on Zoom. @vyasr, @b-butler, @cbkerr, @klywang, @csadorf, @kidrahahjo, @mikehenry
+
+- @cbkerr's presentation to MoSDeF of `signac-dashboard` went well.
+- We discussed what to do with hook names, and the documentation which has not been merged yet.
+  - Decided to change the names to match better with Python concepts and improve clarity.
+  - Will go through a deprecation cycle.
+- We agreed to remove checklists that act like radio buttons, and add a GitHub action that fails if a checkbox is not checked.
 
 ## 2022-02-08
 Meeting on Zoom. Present: @bdice, @vyasr, @b-butler, @cbkerr, @csadorf, @kidrahahjo. Community manager: @bdice.
