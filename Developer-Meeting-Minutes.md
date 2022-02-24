@@ -7,7 +7,9 @@ Meeting on Zoom. @vyasr, @b-butler, @cbkerr, @klywang, @csadorf, @kidrahahjo, @m
 - We discussed what to do with hook names, and the documentation which has not been merged yet.
   - Decided to change the names to match better with Python concepts and improve clarity.
   - Will go through a deprecation cycle.
+  - We want names to consistently use nouns to denote the time when they are executed, e.g. `on_failure` rather than `on_fail`.
 - We agreed to remove checklists that act like radio buttons, and add a GitHub action that fails if a checkbox is not checked.
+- We discussed moving our internals away from `DeprecationWarning` in favor of `FutureWarning` since the former is targeted at developers and is hidden by default. We need to patch the `deprecation` package to support this change or vendor our own fork of it.
 
 ## 2022-02-08
 Meeting on Zoom. Present: @bdice, @vyasr, @b-butler, @cbkerr, @csadorf, @kidrahahjo. Community manager: @bdice.
