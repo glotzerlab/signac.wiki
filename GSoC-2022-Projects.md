@@ -107,7 +107,7 @@ See below.
 
 Our development team is distributed across several time zones, and we have an active [Slack workspace](https://join.slack.com/t/signac/shared_invite/enQtNzk2MTUxNjU5ODkzLWM1NDFmMzRmMTA2MjFlN2ZiOTQ4MDBjNmIwMmM4YTgyZTQ1ODFkMGNhZTc5M2IwMmE1MWJiOTliN2Y2Y2M3ZDY), biweekly video calls, and biweekly development "sprints" to coordinate our efforts.
 
-The following signac team members are interested in being GSoC 2022 Mentors:
+The following signac team members are interested in mentoring GSoC 2022 participants:
 
 * Bradley Dice ([@bdice](http://github.com/bdice))
 * Brandon Butler ([@b-butler](https://github.com/b-butler))
