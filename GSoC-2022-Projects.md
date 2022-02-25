@@ -66,8 +66,6 @@ See below.
 
 **Difficulty:** Medium. **Time commitment:** 175 hours.
 
-_Note: This project can be scaled up to a "large" project (350 hours) if the applicant is interested._
-
 ### Background
 
 The **signac-flow** workflow model is designed around the concept of _operations_ acting on jobs. It relies on **signac** to manage job data, allowing **signac-flow** to focus on workflow definition and execution. Recent expansions of this model have enabled _groups_ of multiple operations to act on jobs, as well as operations that can act on _aggregates_ of multiple jobs. Specific operation requirements (such as the required number of CPUs or GPUs to run on) are expressed using _directives_, while the execution graph itself (e.g. operation A must be completed before operation B) is expressed using _conditions_. All of these core concepts -- operations, groups, aggregates, directives, and conditions -- are defined using a convenient and expressive [decorator](https://docs.python.org/3/reference/compound_stmts.html#function-definitions)-based API. However, the expansion of the workflow model has exposed some limitations with this API, particularly with respect to the fragility of composing many decorators that each have their own set of options.
