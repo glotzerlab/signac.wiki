@@ -33,7 +33,11 @@ Note that the **signac** framework has a few separate repositories where issues 
 
 **Difficulty:** Medium. **Time commitment:** 175 hours.
 
+### Background
+
 The core functionality of signac is the management of a database on the filesystem. The database is called a _project_, and the items in the database are called _jobs_. Metadata associated with a job is stored in the job _state point_ and _document_ JSON files, which are distributed throughout the database in subdirectories corresponding to each job. One of signac's core features is the ability to interact with data and metadata through a Python API and a command-line interface (CLI). Users can perform standard database operations “create, read, update, delete” as well as execute search queries, import/export data, synchronize multiple projects, and create “views” using symbolic links.
+
+### Goals and Outcomes
 
 In this project, you will develop a new feature for the signac framework: a [REST API](https://en.wikipedia.org/wiki/Representational_state_transfer) that allows users to interface with a signac project through [HTTP requests like GET/PUT/POST/DELETE](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) in a similar way to the existing Python and CLI interfaces. There are 3 overarching goals for this project:
 
@@ -64,10 +68,12 @@ See below.
 
 _Note: This project can be scaled up to a "large" project (350 hours) if the applicant is interested._
 
+### Background
+
 The signac-flow workflow model is designed around the concept of _operations_ acting on jobs. It relies on signac to manage job data, allowing signac-flow to focus on workflow definition and execution. Recent expansions of this model have enabled _groups_ of multiple operations to act on jobs, as well as operations that can act on _aggregates_ of multiple jobs. Specific operation requirements (such as the required number of CPUs or GPUs to run on) are expressed using _directives_, while the execution graph itself (e.g. operation A must be completed before operation B) is expressed using _conditions_. All of these core concepts -- operations, groups, aggregates, directives, and conditions -- are defined using a convenient and expressive [decorator](https://docs.python.org/3/reference/compound_stmts.html#function-definitions)-based API. However, the expansion of the workflow model has exposed some limitations with this API, particularly with respect to the fragility of composing many decorators that each have their own set of options.
 
+### Goals and Outcomes
 
-### Outcomes
 In this project, you will enable users to define workflows leveraging the expressive and powerful features of the signac-flow framework with a more succinct and readable syntax. The three major goals of this project are:
 
 1. Study the design constraints of the existing API. Some known issues and design flaws include: decorator ordering (discussed in [#600](https://github.com/glotzerlab/signac-flow/issues/600) and [#538](https://github.com/glotzerlab/signac-flow/issues/538)), limited ability to re-use operation decorator logic, problems in combining module-level decorators and Project-level decorators, inability to cache the results of condition functions ([#125](https://github.com/glotzerlab/signac-flow/issues/125)), and internal complexity with operator/group registration ([#237](https://github.com/glotzerlab/signac-flow/issues/237)).
