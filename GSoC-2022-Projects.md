@@ -29,7 +29,9 @@ Note that the **signac** framework has a few separate repositories where issues 
 
 # Projects
 
-## 1. **Medium (175 hours)**: Developing a RESTful Interface for Data Managed with signac
+## 1. Developing a RESTful Interface for Data Managed with signac
+
+**Difficulty:** Medium. **Time commitment:** 175 hours.
 
 The core functionality of signac is the management of a database on the filesystem. The database is called a _project_, and the items in the database are called _jobs_. Metadata associated with a job is stored in the job _state point_ and _document_ JSON files, which are distributed throughout the database in subdirectories corresponding to each job. One of signac's core features is the ability to interact with data and metadata through a Python API and a command-line interface (CLI). Users can perform standard database operations “create, read, update, delete” as well as execute search queries, import/export data, synchronize multiple projects, and create “views” using symbolic links.
 
@@ -37,20 +39,56 @@ In this project, you will develop a new feature for the signac framework: a [RES
 
 1. Develop an [Internationalized Resource Identifier (IRI)](https://en.wikipedia.org/wiki/Internationalized_Resource_Identifier) schema for representing core signac data structures like projects, jobs, state points, and search queries over the project. This will serve as the basis for the REST API endpoints. For previous discussions of this, see [#96](https://github.com/glotzerlab/signac/issues/96) and [#189](https://github.com/glotzerlab/signac/pull/189). The addition of IRIs will allow provenance tracking and stable cross-links between signac data structures, strengthening the framework’s core abilities to manage, track, and archive research data.
 2. Using an industry standard Python API framework (such as [FastAPI](https://fastapi.tiangolo.com/)), implement, document, and test an application that can respond to requests for data from signac projects with data in a standard format, such as [JSON](https://en.wikipedia.org/wiki/JSON) (signac already uses JSON internally). This API will be documented with Sphinx and tested with pytest, like the existing Python and CLI interfaces.
-3. Build an example client for the REST API that demonstrates its features. This can be simple, using a library like requests, or a web-based application if time allows.
+3. Build an example client for the REST API that demonstrates its features. This can be simple, using a library like [requests](https://docs.python-requests.org/en/latest/), or a web-based application if time allows.
 
-## 2. **Medium (175 hours)**: Revising the signac-flow API
+### Skills
 
-Note: This project can easily be scaled up to a large project if the applicant is interested in one.
+- **Required:** Python 3 programming experience
+- **Required:** Experience using `git` for version control (ideally with GitHub workflows like issues and pull requests)
+- Preferred: Knowledge of JSON format
+- Preferred: Knowledge of a package/tool/framework/library in any of the following fields (any programming language is acceptable - the links below list Python packages in those fields):
+  - [databases](https://github.com/vinta/awesome-python#database) / [database drivers](https://github.com/vinta/awesome-python#database-drivers) / [ORM](https://github.com/vinta/awesome-python#orm)
+  - [web frameworks](https://github.com/vinta/awesome-python#web-frameworks)
+  - [RESTful APIs](https://github.com/vinta/awesome-python#restful-api)
+  - [template engines](https://github.com/vinta/awesome-python#template-engine)
+  - [testing](https://github.com/vinta/awesome-python#testing)
+
+### Mentorship
+
+See below.
+
+
+## 2. Revising the signac-flow API
+
+**Difficulty:** Medium. **Time commitment:** 175 hours.
+
+_Note: This project can be scaled up to a "large" project (350 hours) if the applicant is interested._
 
 The signac-flow workflow model is designed around the concept of _operations_ acting on jobs. It relies on signac to manage job data, allowing signac-flow to focus on workflow definition and execution. Recent expansions of this model have enabled _groups_ of multiple operations to act on jobs, as well as operations that can act on _aggregates_ of multiple jobs. Specific operation requirements (such as the required number of CPUs or GPUs to run on) are expressed using _directives_, while the execution graph itself (e.g. operation A must be completed before operation B) is expressed using _conditions_. All of these core concepts -- operations, groups, aggregates, directives, and conditions -- are defined using a convenient and expressive [decorator](https://docs.python.org/3/reference/compound_stmts.html#function-definitions)-based API. However, the expansion of the workflow model has exposed some limitations with this API, particularly with respect to the fragility of composing many decorators that each have their own set of options.
 
+
+### Outcomes
 In this project, you will enable users to define workflows leveraging the expressive and powerful features of the signac-flow framework with a more succinct and readable syntax. The three major goals of this project are:
 
 1. Study the design constraints of the existing API. Some known issues and design flaws include: decorator ordering (discussed in [#600](https://github.com/glotzerlab/signac-flow/issues/600) and [#538](https://github.com/glotzerlab/signac-flow/issues/538)), limited ability to re-use operation decorator logic, problems in combining module-level decorators and Project-level decorators, inability to cache the results of condition functions ([#125](https://github.com/glotzerlab/signac-flow/issues/125)), and internal complexity with operator/group registration ([#237](https://github.com/glotzerlab/signac-flow/issues/237)).
 2. Design a new API, which may be based on the existing proposals in [#600](https://github.com/glotzerlab/signac-flow/issues/600). The final API design will be developed with GSoC mentors and other members of the signac development team. The API should focus on addressing user needs such as reducing complexity for first-time users while continuing to enable the expressive and powerful features of the framework. The new API will be documented with [Sphinx](https://www.sphinx-doc.org/en/master/) and tested with [pytest](https://docs.pytest.org/en/stable/contents.html), like the existing features of the package.
 3. Develop [Jupyter notebook](https://jupyter.org/) examples and updated tutorials to reflect the new API design.
 
+### Skills
+
+- **Required:** Python 3 programming experience
+- **Required:** Experience using `git` for version control (ideally with GitHub workflows like issues and pull requests)
+- Preferred: Knowledge of a package/tool/framework/library in any of the following fields (any programming language is acceptable - the links below list Python packages in those fields):
+  - high-performance computing
+  - [job schedulers](https://github.com/vinta/awesome-python#job-scheduler)
+  - [parallel computing](https://github.com/vinta/awesome-python#concurrency-and-parallelism) or [distributed computing](https://github.com/vinta/awesome-python#distributed-computing)
+  - [task queues](https://github.com/vinta/awesome-python#task-queues)
+  - [template engines](https://github.com/vinta/awesome-python#template-engine)
+  - [testing](https://github.com/vinta/awesome-python#testing)
+
+### Mentorship
+
+See below.
 
 ## Why work on **signac**?
 
@@ -62,6 +100,8 @@ In this project, you will enable users to define workflows leveraging the expres
 ## Mentorship
 
 Our development team is distributed across several time zones, and we have an active [Slack workspace](https://join.slack.com/t/signac/shared_invite/enQtNzk2MTUxNjU5ODkzLWM1NDFmMzRmMTA2MjFlN2ZiOTQ4MDBjNmIwMmM4YTgyZTQ1ODFkMGNhZTc5M2IwMmE1MWJiOTliN2Y2Y2M3ZDY), biweekly video calls, and biweekly development "sprints" to coordinate our efforts.
+
+The following signac team members are interested in being GSoC 2022 Mentors:
 
 * Bradley Dice ([@bdice](http://github.com/bdice))
 * Brandon Butler ([@b-butler](https://github.com/b-butler))
