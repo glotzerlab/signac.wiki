@@ -97,14 +97,14 @@ In this project, you will enable users to define workflows leveraging the expres
 
 See below.
 
-## Why work on **signac**?
+# Why work on **signac**?
 
 * Learn to automate and scale computational workflows from laptops to [the world's largest supercomputers](https://signac.io/development/2018/12/05/summit-workshop.html)
 * Improve your skills in designing user-centered APIs, working on collaborative teams, and using scientific Python
 * Work on a project that will be used by scientific researchers at institutions around the globe
 * Work with a friendly team!
 
-## Mentorship
+# Mentorship
 
 Our development team is distributed across several time zones, and we have an active [Slack workspace](https://join.slack.com/t/signac/shared_invite/enQtNzk2MTUxNjU5ODkzLWM1NDFmMzRmMTA2MjFlN2ZiOTQ4MDBjNmIwMmM4YTgyZTQ1ODFkMGNhZTc5M2IwMmE1MWJiOTliN2Y2Y2M3ZDY), biweekly video calls, and biweekly development "sprints" to coordinate our efforts.
 
