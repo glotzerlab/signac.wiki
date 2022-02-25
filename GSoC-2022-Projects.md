@@ -29,6 +29,9 @@ Note that the **signac** framework has a few separate repositories where issues 
 
 # Projects
 
+[1. Developing a RESTful Interface for Data Managed with **signac**](https://github.com/glotzerlab/signac/wiki/GSoC-2022-Projects#1-developing-a-restful-interface-for-data-managed-with-signac)
+[2. Revising the signac-flow API](https://github.com/glotzerlab/signac/wiki/GSoC-2022-Projects#2-revising-the-signac-flow-api)
+
 ## 1. Developing a RESTful Interface for Data Managed with **signac**
 
 **Difficulty:** Medium. **Time commitment:** 175 hours.
