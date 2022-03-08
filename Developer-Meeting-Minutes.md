@@ -1,5 +1,25 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
+
+## 2022-03-08
+Meeting on Zoom. @atravitz, @vyasr, @b-butler, @cbkerr, @bdice Community manager: @mikehenry
+
+- @cbkerr Deprecation warnings popping up on tests, how should we handle this?
+  - @vyasr use pytest's warning context manager to catch them, and make a PR adding a flag to error if the signac package throws any uncaught warnings.
+- An empty `groupby` doesn't throw an error, @cbkerr will make an issue
+- @cbkerr presenting at APS next week
+- We need to release hooks + docs
+- @vyasr
+  - Schema migration going well
+  - Check [PR #865](https://github.com/glotzerlab/signac/pull/685) to see if there are any APIs we can remove before 2.0
+  - Rename synced collections module with an `_` prefix and split into separate package namespace as part of 2.0 release
+  - @vyasr will make a google doc to roadmap future signac, flow, and dashboard development
+- @cbkerr Should we do a beta release of 2.0?
+  - Not worth the effort, we are slowly deprecating APIs and we will be ready for the bug reports that come in post 2.0 release
+- We are keeping PRs small so keep and eye out and keep reviewing them
+- [Issue 283](https://github.com/glotzerlab/signac/issues/283) Would be a good first issue once we pick a TOML parsing package
+- If you see any functions and think "why does this exist?" please make an issue! We want to remove as much of the API as we can before the 2.0 release
+
 ## 2022-02-22
 Meeting on Zoom. @vyasr, @b-butler, @cbkerr, @klywang, @csadorf, @kidrahahjo, @mikehenry
 
