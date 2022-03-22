@@ -2,6 +2,33 @@
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
 ## 2022-03-08
+Meeting on Zoom. @atravitz, @vyasr, @b-butler, @cbkerr, @csadorf Community manager: @mikehenry
+
+- Note: If you get two approvals, you can merge your own PR
+- @cbkerr talk went well, replace Vyas scipy talk on web page?
+  - @b-butler Make youtube playlist for all videos
+  - @cbkerr will turn talk into content page on docs
+  - @cbkerr talks about use cases
+    - New users on HPC resources
+    - Use signac to apply multiple models on the same dataset for ML
+    - Migrate from unmaintained and unsupported workflow tools
+- @vyasr roadmap draft
+  - signac (not flow)
+  - ~6 month-ish roadmap
+  - For 2.0 we should try and plan any breaking changes before 2.0 so post 2.0 we can just have minor releases
+    - Address TODOs in code base: Need to identify them, scope them, turn them into issues, add comment linking them to issue number (@atravitz will tackle this)
+    - Try and minimize breaking pain by scoping upcoming 2.0 changes
+  - for 2.1 REST API
+    - path is relative to host file path
+    - need to figure out a good URI
+    - https://github.com/glotzerlab/signac/pull/189
+    - Working with different file layouts
+    - Try and do as many non-breaking things we can , maybe create a prototype
+    - Triage features that assume flat data structure
+  - @atravitz & @cbkerr We do need to be careful to not add unnecessary complexity, users have a hard time already how flexible things are
+  - @atravitz & @cbkerr We also need to make sure things are communicated in a way that doesn't  make new users worried
+
+## 2022-03-08
 Meeting on Zoom. @atravitz, @vyasr, @b-butler, @cbkerr, @bdice Community manager: @mikehenry
 
 - @cbkerr Deprecation warnings popping up on tests, how should we handle this?
