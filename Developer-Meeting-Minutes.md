@@ -4,7 +4,7 @@ Typically collected by the [rotating Community Manager](https://signac.io/govern
 ## 2022-04-05
 Meeting on zoom. @vyasr, @b-butler, @csadorf, @bdice, Community manager: @cbkerr
 
-- signac at FOMMS
+- signac at [FOMMS](http://fomms.org/)
   - Corwin is planning to do a workshop to help convert people's scripts to signac.
     - Brandon advised to consider challenges of an audience of experienced MOSDEF users and new users. Corwin suggests enlisting experienced users to help with workshop.
     - Bradley: could develop this workshop into a SciPy tutorial.
