@@ -1,6 +1,31 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-04-05
+Meeting on zoom. @vyasr, @b-butler, @csadorf, @bdice, Community manager: @cbkerr
+
+- signac at FOMMS
+  - Corwin is planning to do a workshop to help convert people's scripts to signac.
+    - Brandon advised to consider challenges of an audience of experienced MOSDEF users and new users. Corwin suggests enlisting experienced users to help with workshop.
+    - Bradley: could develop this workshop into a SciPy tutorial.
+    - Bradley at FOMMS 2018
+      - 25% of people familiar with signac ("mosdef crowd")
+      - audience seems to be forward-thinking and open to trying
+- Corwin will prepare a release of signac-flow tonight.
+- GSOC
+  - https://developers.google.com/open-source/gsoc/timeline.
+  - Numfocus handles applications and submits request to google.
+    - We can assume we'll have 1 slot but can't promise to students in case something happens on Google's end.
+    - We haven't been as active at recruiting contributors this year.
+    - Need to better publicize project ideas and encourage students to get our help preparing their application materials. We drafted a statement and Bradley [posted about this in Slack](https://signac.slack.com/archives/CPEHE14R5/p1649177345886489).
+- Breaking changes in 2.0 vs leaving until 3.0
+  - See discussion in this thread: https://github.com/glotzerlab/signac/pull/714/files#r832623162
+  - We agreed that there should be **"No FutureWarnings or DeprecationWarnings in the 2.0 release"**
+    - Simon clarifies that we want to think very hard if any breaking changes require major effort by the user.
+- Future: We'll work on a migration guide as we update our own examples and based on change log entries.
+
+
+
 ## 2022-03-08
 Meeting on Zoom. @atravitz, @vyasr, @b-butler, @cbkerr, @csadorf Community manager: @mikehenry
 
