@@ -1,6 +1,34 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-04-19
+Meeting on Zoom. @atravitz, @vyasr, @b-butler, @mikehenry, Community manager: @cbkerr
+
+
+We discussed big picture topics within documentation.
+
+1) Ongoing work on glossary
+
+    [All are invited to comment on the draft glossary of signac terms.](https://docs.google.com/document/d/1_merhcK3ohas4IloE616yL7gypMRFcaQLh2oChExC7o/edit?usp=sharing).
+
+    As we work toward signac 2.0, which will break things, Vyas mentioned that we might be able to change names if needed, and this is the time to do it. Brandon mentioned that we could implement new objects if the documentation effort implies that something is missing.
+
+   Big picture questions include: when do we need to distinguish between the general concept, the python object, and the implementation (eg, how it appears on the file system or in a future MongoDB)
+
+   Next steps: invite collaboration of the Google Doc glossary for feedback before scheduling a final review session to agree on terms.
+
+2) Linter for the documentation
+
+   **Goal**: save reviewer time for common corrections and help check spelling and style.
+
+   Corwin proposed [Vale](https://docs.errata.ai/). It can be used with CI/pre-commit
+
+   Corwin demoed possible checks, like for condescending terms ("simply") or enforcing certain terminology (like "state point" over "statepoint").
+   It's possible to ignore single instances.
+
+   Next step: make with a small PR implementing and fixing the result of non-controversial checks as a base for future 
+
+
 ## 2022-04-05
 Meeting on Zoom. @vyasr, @b-butler, @csadorf, @bdice, Community manager: @cbkerr
 
