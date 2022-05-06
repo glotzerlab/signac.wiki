@@ -1,6 +1,27 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-05-03
+Meeting on Zoom. @cbkerr, @b-butler, @bdice, Community manager: @vyasr
+
+- We have a couple of upcoming presentations. @cbkerr will be presenting signac at FOMMS, and he is also showing a poster at the soft matter summer school at Amherst.
+- signac 2.0 discussions:
+  - Should we have a public config API, or should the CLI be the only interface? The main open question here is whether or not signac-flow requires a signac-specific interface to the config, or whether it can make do with whatever underlying config file API signac uses (e.g. configobj). If the latter, then we should be OK just exposing a CLI. @b-butler is going to investigate.
+  - We need to remove synced collections from the public API fo signac. The amount of effort required to deprecate all components of the module outstrips the value, especially since there's no replacement (we're just removing it and spinning it out into a separate package) so we're going to remove it without deprecation.
+  - We also want to reorganize the package into a flatter namespace once we've completed all other removals on next.
+- We need a signac 1.8 release. There are a lot of deprecations that we need to start surfacing to users. This is especially true because the DeprecationWarning->FutureWarning conversion is going to make a lot of deprecations visible that were previously hidden. There are two blockers right now:
+  - Currently `import signac` throws `FutureWarning`s on master. This is because of the changes to the deprecation policy. It's unclear what exactly is causing this, but we need to fix it before we can release. @bdice will investigate.
+  - If we are going to remove all config APIs from signac we will need to deprecate those as well.
+
+
+- Corwin giving FOMMS talk. He's also showing a poster at the soft matter summer school at Amherst
+- GSoC deadline coming up soon for mentors. May 12 is the deadline from Google. May 5th is the deadline from NF. We only have one applicant. He is also an FTE. We also have not been spending nearly enough time during this project. We need to discuss both these issues and come to a consensus.
+- Should we have public config APIs? The main open question is whether Signac-flow needs specific APIs. Brandon is going to look into this
+- signac needs a 1.8 release. Someone needs to ensure that deprecation warnings don't show up when not using deprecated code paths (specifically, on `import signac`). Bradley is going to try to look into this
+- We want to switch CI to Github actions. Corwin is going to test Github actions out when he does the doc linting PR, then we can switch everything else if that works
+- Synced collections will be removed in 2.0 without deprecation
+- Package reorganization will also happen in 2.0 without deprecation
+
 ## 2022-04-19
 Meeting on Zoom. @atravitz, @vyasr, @b-butler, @mikehenry, Community manager: @cbkerr
 
