@@ -1,6 +1,13 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-05-31
+Meeting on Zoom. @cbkerr, @b-butler, @bdice
+
+- signac-dashboard 0.3.0 is ready to release when someone (@cbkerr / @bdice) has time.
+- @cbkerr showed a draft of a poster he will be presenting at a soft matter physics summer school at UMass Amherst. @cbkerr will also be presenting at FOMMS.
+- @b-butler wrote a issue about how configs are used for signac-flow: https://github.com/glotzerlab/signac-flow/issues/643
+
 ## 2022-05-03
 Meeting on Zoom. @cbkerr, @b-butler, @bdice, Community manager: @vyasr
 
