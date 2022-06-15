@@ -1,6 +1,17 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-06-15
+Meeting on Zoom. @b-butler, @bdice, @vyasr
+
+- @b-butler showed demo of debugging in a container: https://github.com/glotzerlab/signac-docs/pull/167
+- One possible solution is to differentiate [FlowGroup](https://docs.signac.io/projects/flow/en/latest/api.html#the-flowgroup) "options" into submit flags and run flags?
+- Refactoring flow config: https://github.com/glotzerlab/signac-flow/pull/649/
+  - Planning to deprecate and remove config options for `environment_modules` and `import_packaged_environments`.
+  - This will allow us to always get config information from the project. No config information will be needed outside the project.
+  - Users will need to import their own environment modules, rather than having signac-flow automatically import them.
+  - `import_packaged_environments` will always be enabled.
+
 ## 2022-05-31
 Meeting on Zoom. @cbkerr, @b-butler, @bdice
 
