@@ -1,6 +1,12 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-06-29
+Meeting on Zoom. @bdice, @atravitz, @csadorf, @mikehenry
+
+- Short meeting.
+- We might want to use https://github.com/python-jsonschema/check-jsonschema in pre-commit to validate GitHub Actions schema.
+
 ## 2022-06-15
 Meeting on Zoom. @b-butler, @bdice, @vyasr
 
