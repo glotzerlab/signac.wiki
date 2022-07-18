@@ -1,6 +1,16 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-07-13
+Meeting on Zoom. @csadorf, @b-butler, @vyasr, @cbkerr, @kidrahahjo, Community manager: @mikehenry
+ - Final steps for 2.0 release, the 1.8 release.
+     - @vyas remove config API
+     - @csadorf reorganize package (do last)
+     - @kidrahahjo make synced collections an hidden import
+     - We won't make a 1.x branch to backport things
+ - @kidrahahjo what is the status of the tests in signac-flow?
+     - @b-butler added a test for the template filter, feel free to do more work to increase coverage
+
 ## 2022-06-29
 Meeting on Zoom. @bdice, @atravitz, @csadorf, @mikehenry
 
