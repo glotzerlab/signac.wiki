@@ -4,7 +4,7 @@ Typically collected by the [rotating Community Manager](https://signac.io/govern
 ## 2022-07-13
 Meeting on Zoom. @csadorf, @b-butler, @vyasr, @cbkerr, @kidrahahjo, Community manager: @mikehenry
  - Final steps for 2.0 release, the 1.8 release.
-     - @vyas remove config API
+     - @vyasr remove config API
      - @csadorf reorganize package (do last)
      - @kidrahahjo make synced collections an hidden import
      - We won't make a 1.x branch to backport things
