@@ -1,6 +1,30 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-07-27
+Meeting on Zoom. @csadorf, @bdice, @b-butler, @cbkerr, @rskye144 Community manager: @mikehenry
+
+- FOMMS tutorial debrief (@cbkerr)
+    - Presented poster on monday, directed people to workshop, ~1hr long
+    - Went over pi calculation, motivated each step
+    - tutorial covers aggregation
+    - CLI  tool example -> ffmpeg how to convert cat videos to cat gifs 
+    - mybinder ended up working pretty well
+    - @mikehenry: Make issue to track mergiing it into other examples, then rewrite main tutorial with it
+
+- Signac 2.0
+    - @bdice PR 731 do we still need it?  @cbkerr Yes, need to change target to next
+    - PR 423 Good first issue!  
+    - @bdice Need to test 2.0 with flow and dashboard 
+    - @cbkerr Close PR 642, make issue about it
+    - @bdice We need to update pins for signac flow and dashboard for 2.0
+    - @bdice We need to make sure examples work and show best practices 
+    - We won't back port fixes/make a compatibly layer, and will make flow major release with the right pin  
+    - Make sure we document version compatibility 
+    - Lets make a flow 1.0 release for signac 2.0
+    - @cbkerr: will work to unify language around bundle, group, aggregation 
+
+
 ## 2022-07-13
 Meeting on Zoom. @csadorf, @b-butler, @vyasr, @cbkerr, @kidrahahjo, Community manager: @mikehenry
  - Final steps for 2.0 release, the 1.8 release.
