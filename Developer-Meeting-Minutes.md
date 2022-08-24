@@ -1,6 +1,15 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-08-24
+Meeting on Zoom. @bdice, @b-butler, @cbkerr, @kidrahahjo, @mikehenry Community manager: @b-butler
+- signac 2.0 and quicker release cycles
+  - We discussed ramping up our release cycle by allowing smaller releases, even major ones.
+  - Determined to release a 2.0 release of `signac` with current changes on the `next` branch sans changes that break `flow`. A tentative release scheduled for 2022-09-16.
+  - Discussed a potential "hackathon" for a future 3+ release of `signac` that handles some of the larger changes that were planned for `signac` 2.0.
+- signac-flow API changes
+  - Discussed @kidrahahjo's issue [signac-flow #665](https://github.com/glotzerlab/signac-flow/issues/665) and came up with a modified proposal.
+
 ## 2022-07-27
 Meeting on Zoom. @csadorf, @bdice, @b-butler, @cbkerr, @rskye144 Community manager: @mikehenry
 
