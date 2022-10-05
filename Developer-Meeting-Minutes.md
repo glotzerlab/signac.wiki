@@ -1,6 +1,18 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-10-05
+Meeting on Zoom. @b-butler, @cbkerr, @vyasr, @bdice.
+- @b-butler finished 1.8.0 release process.
+- @vyasr will rebase `next` and merge `next` into `master`
+- Before 2.0 can be merged: https://github.com/glotzerlab/signac/milestone/2
+  - A small PR is needed to remove deprecated config APIs
+  - Package reorganization
+  - Prepare signac-flow, signac-dashboard, signac-docs, signac-examples
+- Potential signac-flow API changes
+  - Redesign of the package could be necessary in the future, due to rising technical debt
+  - Long term, we might make aggregation part of the signac data model instead of part of flow.
+
 ## 2022-08-24
 Meeting on Zoom. @bdice, @b-butler, @cbkerr, @kidrahahjo, @mikehenry Community manager: @b-butler
 - signac 2.0 and quicker release cycles
