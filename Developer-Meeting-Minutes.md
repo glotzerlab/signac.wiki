@@ -1,6 +1,25 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-11-02
+Meeting on Zoom, @cbkerr, @b-butler, @vyasr, @mikemhenry
+
+Some [tasks still remain](https://github.com/glotzerlab/signac/issues/844) after merging `next` into `master` on signac. We added to that list with concrete items.
+
+The biggest is reorganization of the internal package structure.
+
+In addition, tasks remain in the following areas:
+
+Docs:
+- Biggest changes are not giving projects names and changing root to path.
+- Need to make sure there is nothing misleading as people come back to docs following the upgrade
+
+
+Flow:
+- Brandon needs people to review his PRs moving decorator logic to one place. These changes will make it easier to bring in new flow developers.
+
+
+
 ## 2022-10-05
 Meeting on Zoom. @b-butler, @cbkerr, @vyasr, @bdice.
 - @b-butler finished 1.8.0 release process.
