@@ -1,6 +1,20 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2022-11-30
+
+Meeting on Zoom, @cbkerr, @csadorf, @b-butler, @vyasr, @bdice
+
+All efforts towards signac 2.0, then we'll shift to making signac-flow more maintainable.
+
+We will update signac-flow and signac-dashboard together with just the changes to support signac 2.0 when it is released.
+
+Release of signac-flow 0.23 will have support for signac 1.8 and address the FutureWarnings generated from signac 1.8.
+Deprecated features in signac-flow 0.23 will be removed in 0.24, and signac 2.0 support will be released in 0.25.
+
+Devs feel free to chip on on PR reviews.
+
+
 ## 2022-11-02
 Meeting on Zoom, @cbkerr, @b-butler, @vyasr, @mikemhenry
 
