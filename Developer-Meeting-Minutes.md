@@ -24,7 +24,7 @@ Simon:
 
 Corwin: Some users are discouraged by the amount and severity of breaking changes lately.
 
-Discussion consensus:  We should release flow 1.0 soon with a non-strict sem ver policy, i.e., breaking changes are defined as changes with major user input.
+Discussion consensus:  We should release flow 1.0 soon with a non-strict sem ver policy, i.e., breaking changes are defined as changes with major user impact.
 
 ## 2022-11-30
 
