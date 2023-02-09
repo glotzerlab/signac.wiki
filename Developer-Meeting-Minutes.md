@@ -6,25 +6,18 @@ Typically collected by the [rotating Community Manager](https://signac.io/govern
 
 Meeting on zoom: @csadorf (notes), @cbkerr, @b-butler, @mikemhenry
 
-### signac 2.0
-
-(Brandon) Blocked by verification that signac-flow still works; but it looks like it does.
-The migration path was pretty straight-forward.
-
-### Potential projects for new contributors
-
-Brandon:
-- signac sub-dataspaces
-- adding more flow hooks
-
-Simon:
-- URIs
-
-### Is flow stable enough for 1.0?
-
-Corwin: Some users are discouraged by the amount and severity of breaking changes lately.
-
-Discussion consensus:  We should release flow 1.0 soon with a non-strict sem ver policy, i.e., breaking changes are defined as changes with major user impact.
+- signac 2.0:
+  - (Brandon) Blocked by verification that signac-flow still works; but it looks like it does.
+    The migration path was pretty straight-forward.
+- Potential projects for new contributors:
+  - Brandon:
+    - signac sub-dataspaces
+    - adding more flow hooks
+  - Simon:
+    - URIs
+- Is flow stable enough for 1.0?:
+  - Corwin: Some users are discouraged by the amount and severity of breaking changes lately.
+  - Discussion consensus:  We should release flow 1.0 soon with a non-strict sem ver policy, i.e., breaking changes are defined as changes with major user impact.
 
 ## 2022-11-30
 
