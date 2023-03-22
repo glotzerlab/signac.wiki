@@ -1,6 +1,19 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2023-03-22
+
+Meeting on zoom: @cbkerr, @b-butler, @mikehenry, @bdice, @vyasr
+
+__signac 2.0 release__
+- Planned for signac 2.0 release meeting, Thursday March 30th (2pm EST)
+- Decided to create entralized checklist for todo items for signac 2.0 release.
+- Delegated tasks to be done before next Thursady:
+    - Update `signac-examples` @bdice
+    - Update `signac-docs` @vyasr
+    - Check API docs for lingering version 1.x references @b-butler
+    - Review docs PRs @cbkerr
+    - Check website @mikehenry
 
 ## 2023-02-08
 
