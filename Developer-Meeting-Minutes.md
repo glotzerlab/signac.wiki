@@ -7,10 +7,10 @@ Meeting on zoom: @cbkerr, @b-butler, @mikehenry, @bdice, @vyasr
 
 __signac 2.0 release__
 - Planned for signac 2.0 release meeting, Thursday March 30th (2pm EST)
-- Decided to create entralized checklist for todo items for signac 2.0 release.
-- Delegated tasks to be done before next Thursady:
-    - Update `signac-examples` @bdice
-    - Update `signac-docs` @vyasr
+- Decided to create centralized checklist for todo items for signac 2.0 release.
+- Delegated tasks to be done before next Thursday:
+    - Update `signac-examples` @bdice https://github.com/glotzerlab/signac-examples/pull/59
+    - Update `signac-docs` @vyasr https://github.com/glotzerlab/signac-docs/pull/183
     - Check API docs for lingering version 1.x references @b-butler
     - Review docs PRs @cbkerr
     - Check website @mikehenry
