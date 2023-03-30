@@ -20,7 +20,7 @@ A patch release should be created to release changes that fix critical issues su
 
 The main citation metadata is stored in the `CITATION.cff` file. The authors listed here should only contain the core contributors and the main PI(s).
 
-The `contributors.yaml` contains additional contributors who will be listed as part of the Zenodo record, but would not be listed by name in citations.
+The `contributors.yaml` contains additional contributors who would not be listed by name in citations.
 
 ### Notes
 `bumpversion` is configured to _not_ make a tag. GitHub's release tool will make the tag when you click "Publish Release."
@@ -32,7 +32,6 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Finalize changelog entries (review commits to ensure completeness).
 * [ ] Update version and release date in changelog.
 * [ ] Review and update `CITATION.cff` and `contributors.yaml`.
-* [ ] Update Zenodo metadata (`.zenodo.json`) by running `./.sync-zenodo-metadata.py --in-place`.
 * [ ] Make sure that package requirements are consistent in `pyproject.toml` and `requirements.txt`.
 * [ ] Draft release on GitHub: Go to the "Releases" page from the sidebar on the repo home page, and click "Draft a new release." Put the new changelog entries in the description, see past releases for formatting. Add the tag name `vX.Y.Z`. **Click "Save draft", not "Publish release" for now.**
 * [ ]  Merge `main` into release branch.
@@ -46,7 +45,6 @@ The `contributors.yaml` contains additional contributors who will be listed as p
 * [ ] Check that the **PyPI** ([signac](https://pypi.org/project/signac/), [signac-flow](https://pypi.org/project/signac-flow/), [signac-dashboard](https://pypi.org/project/signac-dashboard/)) package has been updated.
 * [ ] Update **conda-forge feedstock** ([signac](https://github.com/conda-forge/signac-feedstock/), [signac-flow](https://github.com/conda-forge/signac-flow-feedstock/), [signac-dashboard](https://github.com/conda-forge/signac-dashboard-feedstock/)). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
 * [ ] Check that the conda packages have been updated.
-* [ ] Review and create Zenodo release for new major versions (see instructions).
 * [ ] Close the GitHub milestone.
 
 ### Checklist (hotfix release)
@@ -58,7 +56,6 @@ _WARNING: INSTRUCTIONS FOR HOTFIX RELEASES ARE UNTESTED._
 * [ ] Merge individual hotfixes from branches (`hotfix/issue-xxx`) via PRs
 * [ ] Finalize changelog entries (review commits to ensure completeness).
 * [ ] Review and update `CITATION.cff` and `contributors.yaml`.
-* [ ] Update Zenodo metadata (`.zenodo.json`) by running `./.sync-zenodo-metadata.py --in-place`.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Draft release on GitHub (put changelog in description, see past releases for format). **Click "Save draft", not "Publish release" for now.**
 * [ ] Bump version with `bumpversion patch` command and push.
@@ -68,7 +65,6 @@ _WARNING: INSTRUCTIONS FOR HOTFIX RELEASES ARE UNTESTED._
 * [ ] Check that the **PyPI** ([signac](https://pypi.org/project/signac/), [signac-flow](https://pypi.org/project/signac-flow/)) package has been updated.
 * [ ] Update **conda-forge feedstock** ([signac](https://github.com/conda-forge/signac-feedstock/), [signac-flow](https://github.com/conda-forge/signac-flow-feedstock/)). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
 * [ ] Check that the conda packages have been updated.
-* [ ] Review and create Zenodo release (see instructions).
 * [ ] Resolve conflicts and merge the release branch's via pull request into `main` (see instructions).
 
 ### Create release branch
