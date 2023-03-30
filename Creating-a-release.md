@@ -38,7 +38,7 @@ The `contributors.yaml` contains additional contributors who would not be listed
 * [ ] Bump version with `bumpversion [patch|minor|major]` command. Bumpversion is configured NOT to make a tag. The tag will be made when the GitHub release is published.
 * [ ] Push release branch.
 * [ ] Create a pull request for the release branch.
-* [ ] Check **TestPyPi** ([signac](https://test.pypi.org/project/signac/), [signac-flow](https://test.pypi.org/project/signac-flow/), [signac-dashboard](https://test.pypi.org/project/signac-dashboard/)) package builds and review README.
+* [ ] Check **TestPyPI** ([signac](https://test.pypi.org/project/signac/), [signac-flow](https://test.pypi.org/project/signac-flow/), [signac-dashboard](https://test.pypi.org/project/signac-dashboard/)) package builds and review README.
 * [ ] Apply any last minute changes if needed.
 * [ ] Merge the release branch's pull request into `main` (see instructions).
 * [ ] Publish release on GitHub from `main` (which should be pointing to the commit from the merged PR).
@@ -59,7 +59,7 @@ _WARNING: INSTRUCTIONS FOR HOTFIX RELEASES ARE UNTESTED._
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Draft release on GitHub (put changelog in description, see past releases for format). **Click "Save draft", not "Publish release" for now.**
 * [ ] Bump version with `bumpversion patch` command and push.
-* [ ] Check **TestPyPi** ([signac](https://test.pypi.org/project/signac/), [signac-flow](https://test.pypi.org/project/signac-flow/)) package builds and review README.
+* [ ] Check **TestPyPI** ([signac](https://test.pypi.org/project/signac/), [signac-flow](https://test.pypi.org/project/signac-flow/)) package builds and review README.
 * [ ] Apply any last minute changes if needed.
 * [ ] Publish release on GitHub directly from release branch
 * [ ] Check that the **PyPI** ([signac](https://pypi.org/project/signac/), [signac-flow](https://pypi.org/project/signac-flow/)) package has been updated.
