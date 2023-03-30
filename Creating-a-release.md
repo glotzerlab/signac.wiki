@@ -103,11 +103,3 @@ git merge --no-ff release/X.Y.Z
 git push
 git branch -d release/X.Y.Z
 ```
-
-### Upload to Zenodo
-
-In case that the automatic upload failed, please use the [upload-zenodo](https://github.com/csadorf/zenodo-upload) script:
-
-```
-upload-zenodo glotzerlab signac vX.Y.Z --new-version --deposit-id 2594024
-```
