@@ -1,9 +1,23 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2023-04-05
+
+- @bdice, @csadorf, @b-butler, @mikemhenry, @cbkerr
+- Work following up on signac 2.0 release: just signac-examples updates are needed, then we will continue as normal with PR reviews for open features.
+- Next time: Discuss a couple of roadmap documents from last year with @vyasr
+- signac-flow: We would like to finish up the open work, and then roadmap towards a 1.0 release
+- Submission script refactoring (https://github.com/glotzerlab/signac-flow/pull/722)
+  - @csadorf: We've gone back and forth on whether logic should be in template (Jinja) or (environment) Python files.
+  - Active signac developers using signac-flow submission (@b-butler, @cbkerr) should be willing to maintain all changes and functionality since no other maintainers have access to test submission functionality.
+  - Changes should focus on maintainability and ease of use. Focus on the clusters and use cases we know users actually need.
+- Interest in signac development among current Glotzer lab members is limited. The current features seem to meet the needs of most users. (This is okay!)
+  - Adoption is usually limited by friction - signac is just another tool to learn at the same time as simulation and analysis.
+- @cbkerr is working on a signac-dashboard PR using blueprints (https://github.com/glotzerlab/signac-dashboard/pull/182). @bdice will review when time allows.
+
 ## 2023-03-22
 
-Meeting on zoom: @cbkerr, @b-butler, @mikehenry, @bdice, @vyasr
+Meeting on zoom: @cbkerr, @b-butler, @mikemhenry, @bdice, @vyasr
 
 __signac 2.0 release__
 - Planned for signac 2.0 release meeting, Thursday March 30th (2pm EST)
