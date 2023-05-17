@@ -1,6 +1,17 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2023-05-17
+- @bdice, @b-butler, @cbkerr, @vyasr
+- We decided we want to remove triage manager role. @bdice will open the necessary PRs and remove it from the calendar
+- synced_collections should be ready to finalize. A couple of small changes outstanding
+  - @b-butler brought up that the Changelog date needs updating
+  - @bdice has a small fix for docs
+  - @vyasr has conda-forge package ready
+  - @vyasr has signac-docs PR ready
+  - @bdice has PRs ready for signac to use synced_collections
+- @b-butler has some scripts to add to signac-flow to make it easier to test templates for submission in different environments.
+
 ## 2023-04-05
 
 - @bdice, @csadorf, @b-butler, @mikemhenry, @cbkerr
