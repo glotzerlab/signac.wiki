@@ -35,7 +35,7 @@ The `contributors.yaml` contains additional contributors who would not be listed
 * [ ] Make sure that package requirements are consistent in `pyproject.toml` and `requirements.txt`.
 * [ ] Draft release on GitHub: Go to the "Releases" page from the sidebar on the repo home page, and click "Draft a new release." Put the new changelog entries in the description, see past releases for formatting. Add the tag name `vX.Y.Z`. **Click "Save draft", not "Publish release" for now.**
 * [ ]  Merge `main` into release branch.
-* [ ] Bump version with `bumpversion [patch|minor|major]` command. Bumpversion is configured NOT to make a tag. The tag will be made when the GitHub release is published.
+* [ ] Bump version with `bumpversion [patch|minor|major]` command. Bumpversion is configured NOT to make a tag. The tag will be made when the GitHub release is published. The `bumpversion` command is available from https://github.com/c4urself/bump2version (`bump2version` is a maintained fork of the original `bumpversion`).
 * [ ] Push release branch.
 * [ ] Create a pull request for the release branch.
 * [ ] Check **TestPyPI** ([signac](https://test.pypi.org/project/signac/), [signac-flow](https://test.pypi.org/project/signac-flow/), [signac-dashboard](https://test.pypi.org/project/signac-dashboard/)) package builds and review README.
