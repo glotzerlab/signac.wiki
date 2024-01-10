@@ -1,6 +1,18 @@
 # Meeting Minutes
 Typically collected by the [rotating Community Manager](https://signac.io/governance/#community-manager). New information goes at the top.
 
+## 2024-01-10
+- @bdice, @vyasr, @joaander, @cbkerr
+- Decided to add GitHub Discussions as a more permanent home for support discussions. All other Glotzer Lab packages have migrated there.
+  - We will keep Slack alive, Discussions just provides another entry point that better aligns with how the Glotzer Lab is providing support for HOOMD, freud, etc.
+  - Discussions will be added to signac, signac-flow, signac-dashboard, synced_collections.
+  - https://github.com/glotzerlab/signac-docs/pull/198
+- Proposing @cbkerr for a maintainer role. Vote is open.
+- Brief discussion on some signac-flow refactoring on directives.
+  - The current design is aligned more with PBS than SLURM.
+  - Most new clusters use SLURM, so it makes sense to give the users control over directives in a way that maps more closely to SLURM.
+  - https://github.com/glotzerlab/signac-flow/issues/785
+
 ## 2023-05-17
 - @bdice, @b-butler, @cbkerr, @vyasr
 - We decided we want to remove triage manager role. @bdice will open the necessary PRs and remove it from the calendar
